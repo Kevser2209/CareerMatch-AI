@@ -1,0 +1,20 @@
+# Optional semantic stack for CareerMatch AI.
+# Install after requirements.txt:
+#   .venv/bin/python -m pip install -r requirements-semantic.txt
+# requirements.txt stays free of PyTorch so the API can run on TF-IDF alone.
+#
+# Versions verified together on this machine:
+#   sentence-transformers 6.3.0
+#   torch 2.15.0
+#   transformers 5.27.0
+#   pip check: no broken requirements
+#   torch.backends.mps.is_available(): True
+#
+# First semantic request downloads paraphrase-multilingual-MiniLM-L12-v2
+# into the Hugging Face cache when the snapshot is absent.
+# Measured local snapshot e8f8c211226b894fcb81acc59f3b34ba3efd5f42:
+#   unique files 479,729,010 bytes
+#   model.safetensors 470,641,600 bytes
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.27.0

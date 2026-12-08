@@ -1,0 +1,5094 @@
+{
+  "version": 2,
+  "description": "Canonical skills and Turkish/English aliases for boundary-aware matching.",
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Programming",
+      "aliases": [
+        "python",
+        "python3",
+        "python 3"
+      ]
+    },
+    {
+      "name": "Java",
+      "category": "Programming",
+      "aliases": [
+        "java"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming",
+      "aliases": [
+        "javascript",
+        "java script",
+        "js",
+        "ecmascript"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming",
+      "aliases": [
+        "typescript",
+        "type script",
+        "ts"
+      ]
+    },
+    {
+      "name": "C",
+      "category": "Programming",
+      "aliases": [
+        "c"
+      ]
+    },
+    {
+      "name": "C++",
+      "category": "Programming",
+      "aliases": [
+        "c++",
+        "cpp",
+        "c plus plus"
+      ]
+    },
+    {
+      "name": "C#",
+      "category": "Programming",
+      "aliases": [
+        "c#",
+        "csharp",
+        "c sharp"
+      ]
+    },
+    {
+      "name": "Go",
+      "category": "Programming",
+      "aliases": [
+        "golang",
+        "go lang"
+      ]
+    },
+    {
+      "name": "Rust",
+      "category": "Programming",
+      "aliases": [
+        "rust",
+        "rustlang"
+      ]
+    },
+    {
+      "name": "Ruby",
+      "category": "Programming",
+      "aliases": [
+        "ruby"
+      ]
+    },
+    {
+      "name": "PHP",
+      "category": "Programming",
+      "aliases": [
+        "php"
+      ]
+    },
+    {
+      "name": "Swift",
+      "category": "Programming",
+      "aliases": [
+        "swift"
+      ]
+    },
+    {
+      "name": "Kotlin",
+      "category": "Programming",
+      "aliases": [
+        "kotlin"
+      ]
+    },
+    {
+      "name": "Scala",
+      "category": "Programming",
+      "aliases": [
+        "scala"
+      ]
+    },
+    {
+      "name": "R",
+      "category": "Programming",
+      "aliases": [
+        "r"
+      ]
+    },
+    {
+      "name": "MATLAB",
+      "category": "Programming",
+      "aliases": [
+        "matlab"
+      ]
+    },
+    {
+      "name": "Perl",
+      "category": "Programming",
+      "aliases": [
+        "perl"
+      ]
+    },
+    {
+      "name": "Dart",
+      "category": "Programming",
+      "aliases": [
+        "dart"
+      ]
+    },
+    {
+      "name": "Lua",
+      "category": "Programming",
+      "aliases": [
+        "lua"
+      ]
+    },
+    {
+      "name": "Bash",
+      "category": "Programming",
+      "aliases": [
+        "bash"
+      ]
+    },
+    {
+      "name": "PowerShell",
+      "category": "Programming",
+      "aliases": [
+        "powershell",
+        "power shell"
+      ]
+    },
+    {
+      "name": "SQL",
+      "category": "Programming",
+      "aliases": [
+        "sql",
+        "t-sql",
+        "tsql",
+        "pl/sql",
+        "plsql",
+        "t sql"
+      ]
+    },
+    {
+      "name": "HTML",
+      "category": "Programming",
+      "aliases": [
+        "html",
+        "html5"
+      ]
+    },
+    {
+      "name": "CSS",
+      "category": "Programming",
+      "aliases": [
+        "css",
+        "css3"
+      ]
+    },
+    {
+      "name": "SAS",
+      "category": "Programming",
+      "aliases": [
+        "sas"
+      ]
+    },
+    {
+      "name": "COBOL",
+      "category": "Programming",
+      "aliases": [
+        "cobol"
+      ]
+    },
+    {
+      "name": "VBA",
+      "category": "Programming",
+      "aliases": [
+        "vba",
+        "visual basic for applications"
+      ]
+    },
+    {
+      "name": "VB.NET",
+      "category": "Programming",
+      "aliases": [
+        "vb.net",
+        "vbnet"
+      ]
+    },
+    {
+      "name": "Groovy",
+      "category": "Programming",
+      "aliases": [
+        "groovy"
+      ]
+    },
+    {
+      "name": "Elixir",
+      "category": "Programming",
+      "aliases": [
+        "elixir"
+      ]
+    },
+    {
+      "name": "Haskell",
+      "category": "Programming",
+      "aliases": [
+        "haskell"
+      ]
+    },
+    {
+      "name": "Julia",
+      "category": "Programming",
+      "aliases": [
+        "julia"
+      ]
+    },
+    {
+      "name": "Objective-C",
+      "category": "Programming",
+      "aliases": [
+        "objective-c",
+        "objective c"
+      ]
+    },
+    {
+      "name": "Assembly",
+      "category": "Programming",
+      "aliases": [
+        "assembly",
+        "asm"
+      ]
+    },
+    {
+      "name": "Shell Scripting",
+      "category": "Programming",
+      "aliases": [
+        "shell scripting",
+        "shell script",
+        "unix shell"
+      ]
+    },
+    {
+      "name": "React",
+      "category": "Web",
+      "aliases": [
+        "react",
+        "react.js",
+        "reactjs"
+      ]
+    },
+    {
+      "name": "Angular",
+      "category": "Web",
+      "aliases": [
+        "angular",
+        "angularjs"
+      ]
+    },
+    {
+      "name": "Vue.js",
+      "category": "Web",
+      "aliases": [
+        "vue.js",
+        "vuejs",
+        "vue",
+        "vue3",
+        "vue 3"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "category": "Web",
+      "aliases": [
+        "next.js",
+        "nextjs",
+        "next js"
+      ]
+    },
+    {
+      "name": "Nuxt.js",
+      "category": "Web",
+      "aliases": [
+        "nuxt.js",
+        "nuxtjs",
+        "nuxt"
+      ]
+    },
+    {
+      "name": "Svelte",
+      "category": "Web",
+      "aliases": [
+        "svelte",
+        "sveltekit"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "category": "Web",
+      "aliases": [
+        "node.js",
+        "nodejs",
+        "node js",
+        "node-js"
+      ]
+    },
+    {
+      "name": "Express.js",
+      "category": "Web",
+      "aliases": [
+        "express.js",
+        "expressjs",
+        "express js"
+      ]
+    },
+    {
+      "name": "NestJS",
+      "category": "Web",
+      "aliases": [
+        "nestjs",
+        "nest.js"
+      ]
+    },
+    {
+      "name": "Django",
+      "category": "Web",
+      "aliases": [
+        "django"
+      ]
+    },
+    {
+      "name": "Flask",
+      "category": "Web",
+      "aliases": [
+        "flask"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "category": "Web",
+      "aliases": [
+        "fastapi",
+        "fast api"
+      ]
+    },
+    {
+      "name": "Spring",
+      "category": "Web",
+      "aliases": [
+        "spring",
+        "spring framework"
+      ]
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Web",
+      "aliases": [
+        "spring boot",
+        "springboot"
+      ]
+    },
+    {
+      "name": "ASP.NET",
+      "category": "Web",
+      "aliases": [
+        "asp.net",
+        "asp.net core",
+        "aspnet"
+      ]
+    },
+    {
+      "name": ".NET",
+      "category": "Web",
+      "aliases": [
+        ".net",
+        "dotnet",
+        ".net core",
+        "dotnet core"
+      ]
+    },
+    {
+      "name": "Laravel",
+      "category": "Web",
+      "aliases": [
+        "laravel"
+      ]
+    },
+    {
+      "name": "Ruby on Rails",
+      "category": "Web",
+      "aliases": [
+        "ruby on rails",
+        "rails"
+      ]
+    },
+    {
+      "name": "jQuery",
+      "category": "Web",
+      "aliases": [
+        "jquery"
+      ]
+    },
+    {
+      "name": "Bootstrap",
+      "category": "Web",
+      "aliases": [
+        "bootstrap"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Web",
+      "aliases": [
+        "tailwind css",
+        "tailwindcss",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Redux",
+      "category": "Web",
+      "aliases": [
+        "redux"
+      ]
+    },
+    {
+      "name": "GraphQL",
+      "category": "Web",
+      "aliases": [
+        "graphql",
+        "graph ql"
+      ]
+    },
+    {
+      "name": "REST",
+      "category": "Web",
+      "aliases": [
+        "rest",
+        "restful",
+        "rest api"
+      ]
+    },
+    {
+      "name": "gRPC",
+      "category": "Web",
+      "aliases": [
+        "grpc"
+      ]
+    },
+    {
+      "name": "WebSockets",
+      "category": "Web",
+      "aliases": [
+        "websockets",
+        "websocket",
+        "web sockets"
+      ]
+    },
+    {
+      "name": "SOAP API",
+      "category": "Web",
+      "aliases": [
+        "soap api",
+        "soap web service"
+      ]
+    },
+    {
+      "name": "Microservices",
+      "category": "Web",
+      "aliases": [
+        "microservices",
+        "microservice",
+        "micro services",
+        "mikroservis"
+      ]
+    },
+    {
+      "name": "Webpack",
+      "category": "Web",
+      "aliases": [
+        "webpack"
+      ]
+    },
+    {
+      "name": "Vite",
+      "category": "Web",
+      "aliases": [
+        "vite"
+      ]
+    },
+    {
+      "name": "Sass",
+      "category": "Web",
+      "aliases": [
+        "sass",
+        "scss"
+      ]
+    },
+    {
+      "name": "JPA",
+      "category": "Web",
+      "aliases": [
+        "jpa"
+      ]
+    },
+    {
+      "name": "Hibernate",
+      "category": "Web",
+      "aliases": [
+        "hibernate"
+      ]
+    },
+    {
+      "name": "Entity Framework",
+      "category": "Web",
+      "aliases": [
+        "entity framework",
+        "ef core"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Database",
+      "aliases": [
+        "postgresql",
+        "postgres"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "category": "Database",
+      "aliases": [
+        "mysql"
+      ]
+    },
+    {
+      "name": "SQL Server",
+      "category": "Database",
+      "aliases": [
+        "sql server",
+        "mssql",
+        "ms sql",
+        "microsoft sql server"
+      ]
+    },
+    {
+      "name": "Oracle Database",
+      "category": "Database",
+      "aliases": [
+        "oracle database",
+        "oracle db",
+        "oracle sql"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "category": "Database",
+      "aliases": [
+        "mongodb",
+        "mongo db",
+        "mongo"
+      ]
+    },
+    {
+      "name": "Redis",
+      "category": "Database",
+      "aliases": [
+        "redis"
+      ]
+    },
+    {
+      "name": "Elasticsearch",
+      "category": "Database",
+      "aliases": [
+        "elasticsearch",
+        "elastic search"
+      ]
+    },
+    {
+      "name": "Cassandra",
+      "category": "Database",
+      "aliases": [
+        "cassandra"
+      ]
+    },
+    {
+      "name": "DynamoDB",
+      "category": "Database",
+      "aliases": [
+        "dynamodb",
+        "dynamo db"
+      ]
+    },
+    {
+      "name": "SQLite",
+      "category": "Database",
+      "aliases": [
+        "sqlite"
+      ]
+    },
+    {
+      "name": "MariaDB",
+      "category": "Database",
+      "aliases": [
+        "mariadb",
+        "maria db"
+      ]
+    },
+    {
+      "name": "Neo4j",
+      "category": "Database",
+      "aliases": [
+        "neo4j"
+      ]
+    },
+    {
+      "name": "Snowflake",
+      "category": "Database",
+      "aliases": [
+        "snowflake"
+      ]
+    },
+    {
+      "name": "BigQuery",
+      "category": "Database",
+      "aliases": [
+        "bigquery",
+        "big query"
+      ]
+    },
+    {
+      "name": "Firebase",
+      "category": "Database",
+      "aliases": [
+        "firebase"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "category": "Database",
+      "aliases": [
+        "supabase"
+      ]
+    },
+    {
+      "name": "NoSQL",
+      "category": "Database",
+      "aliases": [
+        "nosql"
+      ]
+    },
+    {
+      "name": "SQLAlchemy",
+      "category": "Database",
+      "aliases": [
+        "sqlalchemy"
+      ]
+    },
+    {
+      "name": "Apache Spark",
+      "category": "Data",
+      "aliases": [
+        "apache spark",
+        "spark"
+      ]
+    },
+    {
+      "name": "Hadoop",
+      "category": "Data",
+      "aliases": [
+        "hadoop"
+      ]
+    },
+    {
+      "name": "Kafka",
+      "category": "Data",
+      "aliases": [
+        "kafka",
+        "apache kafka"
+      ]
+    },
+    {
+      "name": "Airflow",
+      "category": "Data",
+      "aliases": [
+        "airflow",
+        "apache airflow"
+      ]
+    },
+    {
+      "name": "dbt",
+      "category": "Data",
+      "aliases": [
+        "dbt"
+      ]
+    },
+    {
+      "name": "Pandas",
+      "category": "Data",
+      "aliases": [
+        "pandas"
+      ]
+    },
+    {
+      "name": "NumPy",
+      "category": "Data",
+      "aliases": [
+        "numpy"
+      ]
+    },
+    {
+      "name": "SciPy",
+      "category": "Data",
+      "aliases": [
+        "scipy"
+      ]
+    },
+    {
+      "name": "Matplotlib",
+      "category": "Data",
+      "aliases": [
+        "matplotlib"
+      ]
+    },
+    {
+      "name": "Seaborn",
+      "category": "Data",
+      "aliases": [
+        "seaborn"
+      ]
+    },
+    {
+      "name": "Plotly",
+      "category": "Data",
+      "aliases": [
+        "plotly"
+      ]
+    },
+    {
+      "name": "Tableau",
+      "category": "Data",
+      "aliases": [
+        "tableau"
+      ]
+    },
+    {
+      "name": "Power BI",
+      "category": "Data",
+      "aliases": [
+        "power bi",
+        "powerbi"
+      ]
+    },
+    {
+      "name": "Microsoft Excel",
+      "category": "Data",
+      "aliases": [
+        "microsoft excel",
+        "ms excel",
+        "excel"
+      ]
+    },
+    {
+      "name": "ETL",
+      "category": "Data",
+      "aliases": [
+        "etl"
+      ]
+    },
+    {
+      "name": "Apache NiFi",
+      "category": "Data",
+      "aliases": [
+        "apache nifi",
+        "nifi"
+      ]
+    },
+    {
+      "name": "Talend",
+      "category": "Data",
+      "aliases": [
+        "talend"
+      ]
+    },
+    {
+      "name": "Informatica",
+      "category": "Data",
+      "aliases": [
+        "informatica"
+      ]
+    },
+    {
+      "name": "SSIS",
+      "category": "Data",
+      "aliases": [
+        "ssis"
+      ]
+    },
+    {
+      "name": "SSRS",
+      "category": "Data",
+      "aliases": [
+        "ssrs"
+      ]
+    },
+    {
+      "name": "Qlik",
+      "category": "Data",
+      "aliases": [
+        "qlik",
+        "qlikview",
+        "qlik sense"
+      ]
+    },
+    {
+      "name": "Alteryx",
+      "category": "Data",
+      "aliases": [
+        "alteryx"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "machine learning",
+        "makine öğrenmesi",
+        "makine ogrenmesi",
+        "ml"
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "deep learning",
+        "derin öğrenme",
+        "derin ogrenme"
+      ]
+    },
+    {
+      "name": "Natural Language Processing",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "natural language processing",
+        "nlp",
+        "doğal dil işleme",
+        "dogal dil isleme"
+      ]
+    },
+    {
+      "name": "Computer Vision",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "computer vision",
+        "bilgisayarlı görü",
+        "bilgisayarli goru"
+      ]
+    },
+    {
+      "name": "Data Science",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "data science",
+        "veri bilimi"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "artificial intelligence",
+        "yapay zeka",
+        "yapay zekâ",
+        "ai"
+      ]
+    },
+    {
+      "name": "Generative AI",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "generative ai",
+        "üretken yapay zeka",
+        "uretken yapay zeka"
+      ]
+    },
+    {
+      "name": "Large Language Models",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "large language models",
+        "llm",
+        "llms",
+        "büyük dil modelleri"
+      ]
+    },
+    {
+      "name": "GPT",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "gpt",
+        "gpt-3",
+        "gpt-4",
+        "gpt-4o",
+        "chatgpt"
+      ]
+    },
+    {
+      "name": "Prompt Engineering",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "prompt engineering",
+        "prompt mühendisliği",
+        "prompt muhendisligi"
+      ]
+    },
+    {
+      "name": "TensorFlow",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "tensorflow",
+        "tensor flow"
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "pytorch"
+      ]
+    },
+    {
+      "name": "Keras",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "keras"
+      ]
+    },
+    {
+      "name": "scikit-learn",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "scikit-learn",
+        "scikit learn",
+        "sklearn"
+      ]
+    },
+    {
+      "name": "Hugging Face",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "hugging face",
+        "huggingface"
+      ]
+    },
+    {
+      "name": "Transformers",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "transformers",
+        "huggingface transformers"
+      ]
+    },
+    {
+      "name": "spaCy",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "spacy"
+      ]
+    },
+    {
+      "name": "NLTK",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "nltk"
+      ]
+    },
+    {
+      "name": "OpenCV",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "opencv"
+      ]
+    },
+    {
+      "name": "XGBoost",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "xgboost"
+      ]
+    },
+    {
+      "name": "LightGBM",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "lightgbm"
+      ]
+    },
+    {
+      "name": "LangChain",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "langchain"
+      ]
+    },
+    {
+      "name": "Retrieval Augmented Generation",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "retrieval augmented generation"
+      ]
+    },
+    {
+      "name": "MLOps",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "mlops",
+        "ml ops"
+      ]
+    },
+    {
+      "name": "MLflow",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "mlflow"
+      ]
+    },
+    {
+      "name": "Weights & Biases",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "weights & biases",
+        "wandb"
+      ]
+    },
+    {
+      "name": "Statistics",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "statistics",
+        "istatistik"
+      ]
+    },
+    {
+      "name": "Neural Networks",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "neural networks",
+        "neural network",
+        "sinir ağları",
+        "sinir aglari"
+      ]
+    },
+    {
+      "name": "Reinforcement Learning",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "reinforcement learning",
+        "pekiştirmeli öğrenme"
+      ]
+    },
+    {
+      "name": "BERT",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "bert"
+      ]
+    },
+    {
+      "name": "Feature Engineering",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "feature engineering",
+        "özellik mühendisliği",
+        "ozellik muhendisligi"
+      ]
+    },
+    {
+      "name": "A/B Testing",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "a/b testing",
+        "a/b test",
+        "ab testing"
+      ]
+    },
+    {
+      "name": "Recommendation Systems",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "recommendation systems",
+        "recommendation system",
+        "öneri sistemleri",
+        "oneri sistemleri"
+      ]
+    },
+    {
+      "name": "OCR",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "ocr",
+        "optical character recognition"
+      ]
+    },
+    {
+      "name": "Data Analysis",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "data analysis",
+        "veri analizi"
+      ]
+    },
+    {
+      "name": "CUDA",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "cuda"
+      ]
+    },
+    {
+      "name": "ONNX",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "onnx"
+      ]
+    },
+    {
+      "name": "Streamlit",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "streamlit"
+      ]
+    },
+    {
+      "name": "Gradio",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "gradio"
+      ]
+    },
+    {
+      "name": "Docker",
+      "category": "DevOps",
+      "aliases": [
+        "docker"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "category": "DevOps",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ]
+    },
+    {
+      "name": "Jenkins",
+      "category": "DevOps",
+      "aliases": [
+        "jenkins"
+      ]
+    },
+    {
+      "name": "Git",
+      "category": "DevOps",
+      "aliases": [
+        "git"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "category": "DevOps",
+      "aliases": [
+        "github"
+      ]
+    },
+    {
+      "name": "GitLab",
+      "category": "DevOps",
+      "aliases": [
+        "gitlab"
+      ]
+    },
+    {
+      "name": "Bitbucket",
+      "category": "DevOps",
+      "aliases": [
+        "bitbucket"
+      ]
+    },
+    {
+      "name": "CI/CD",
+      "category": "DevOps",
+      "aliases": [
+        "ci/cd",
+        "cicd",
+        "ci cd"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "DevOps",
+      "aliases": [
+        "github actions"
+      ]
+    },
+    {
+      "name": "Terraform",
+      "category": "DevOps",
+      "aliases": [
+        "terraform"
+      ]
+    },
+    {
+      "name": "Ansible",
+      "category": "DevOps",
+      "aliases": [
+        "ansible"
+      ]
+    },
+    {
+      "name": "Linux",
+      "category": "DevOps",
+      "aliases": [
+        "linux"
+      ]
+    },
+    {
+      "name": "Nginx",
+      "category": "DevOps",
+      "aliases": [
+        "nginx"
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "category": "DevOps",
+      "aliases": [
+        "prometheus"
+      ]
+    },
+    {
+      "name": "Grafana",
+      "category": "DevOps",
+      "aliases": [
+        "grafana"
+      ]
+    },
+    {
+      "name": "Helm",
+      "category": "DevOps",
+      "aliases": [
+        "helm"
+      ]
+    },
+    {
+      "name": "RabbitMQ",
+      "category": "DevOps",
+      "aliases": [
+        "rabbitmq",
+        "rabbit mq"
+      ]
+    },
+    {
+      "name": "SonarQube",
+      "category": "DevOps",
+      "aliases": [
+        "sonarqube",
+        "sonar qube"
+      ]
+    },
+    {
+      "name": "Maven",
+      "category": "DevOps",
+      "aliases": [
+        "maven"
+      ]
+    },
+    {
+      "name": "Gradle",
+      "category": "DevOps",
+      "aliases": [
+        "gradle"
+      ]
+    },
+    {
+      "name": "npm",
+      "category": "DevOps",
+      "aliases": [
+        "npm"
+      ]
+    },
+    {
+      "name": "ESLint",
+      "category": "DevOps",
+      "aliases": [
+        "eslint"
+      ]
+    },
+    {
+      "name": "Celery",
+      "category": "DevOps",
+      "aliases": [
+        "celery"
+      ]
+    },
+    {
+      "name": "Amazon Web Services",
+      "category": "Cloud",
+      "aliases": [
+        "amazon web services",
+        "aws"
+      ]
+    },
+    {
+      "name": "Microsoft Azure",
+      "category": "Cloud",
+      "aliases": [
+        "microsoft azure",
+        "azure"
+      ]
+    },
+    {
+      "name": "Google Cloud",
+      "category": "Cloud",
+      "aliases": [
+        "google cloud",
+        "google cloud platform",
+        "gcp"
+      ]
+    },
+    {
+      "name": "Azure DevOps",
+      "category": "Cloud",
+      "aliases": [
+        "azure devops"
+      ]
+    },
+    {
+      "name": "CloudFormation",
+      "category": "Cloud",
+      "aliases": [
+        "cloudformation",
+        "cloud formation"
+      ]
+    },
+    {
+      "name": "Pulumi",
+      "category": "Cloud",
+      "aliases": [
+        "pulumi"
+      ]
+    },
+    {
+      "name": "Datadog",
+      "category": "Cloud",
+      "aliases": [
+        "datadog"
+      ]
+    },
+    {
+      "name": "Splunk",
+      "category": "Cloud",
+      "aliases": [
+        "splunk"
+      ]
+    },
+    {
+      "name": "Kibana",
+      "category": "Cloud",
+      "aliases": [
+        "kibana"
+      ]
+    },
+    {
+      "name": "Databricks",
+      "category": "Cloud",
+      "aliases": [
+        "databricks"
+      ]
+    },
+    {
+      "name": "Amazon EC2",
+      "category": "Cloud",
+      "aliases": [
+        "amazon ec2",
+        "ec2"
+      ]
+    },
+    {
+      "name": "Amazon S3",
+      "category": "Cloud",
+      "aliases": [
+        "amazon s3",
+        "s3"
+      ]
+    },
+    {
+      "name": "AWS Lambda",
+      "category": "Cloud",
+      "aliases": [
+        "aws lambda"
+      ]
+    },
+    {
+      "name": "Azure Blob Storage",
+      "category": "Cloud",
+      "aliases": [
+        "azure blob storage",
+        "azure blob"
+      ]
+    },
+    {
+      "name": "HashiCorp Vault",
+      "category": "Cloud",
+      "aliases": [
+        "hashicorp vault"
+      ]
+    },
+    {
+      "name": "Windows Server",
+      "category": "Cloud",
+      "aliases": [
+        "windows server"
+      ]
+    },
+    {
+      "name": "SAP",
+      "category": "SAP",
+      "aliases": [
+        "sap"
+      ]
+    },
+    {
+      "name": "ABAP",
+      "category": "SAP",
+      "aliases": [
+        "abap"
+      ]
+    },
+    {
+      "name": "SAP S/4HANA",
+      "category": "SAP",
+      "aliases": [
+        "sap s/4hana",
+        "s/4hana",
+        "s4hana"
+      ]
+    },
+    {
+      "name": "SAP Fiori",
+      "category": "SAP",
+      "aliases": [
+        "sap fiori",
+        "fiori"
+      ]
+    },
+    {
+      "name": "SAP HANA",
+      "category": "SAP",
+      "aliases": [
+        "sap hana"
+      ]
+    },
+    {
+      "name": "SAP MM",
+      "category": "SAP",
+      "aliases": [
+        "sap mm"
+      ]
+    },
+    {
+      "name": "SAP SD",
+      "category": "SAP",
+      "aliases": [
+        "sap sd"
+      ]
+    },
+    {
+      "name": "SAP FI",
+      "category": "SAP",
+      "aliases": [
+        "sap fi"
+      ]
+    },
+    {
+      "name": "SAP CO",
+      "category": "SAP",
+      "aliases": [
+        "sap co"
+      ]
+    },
+    {
+      "name": "SAP PP",
+      "category": "SAP",
+      "aliases": [
+        "sap pp"
+      ]
+    },
+    {
+      "name": "SAP BW",
+      "category": "SAP",
+      "aliases": [
+        "sap bw"
+      ]
+    },
+    {
+      "name": "SAP BTP",
+      "category": "SAP",
+      "aliases": [
+        "sap btp"
+      ]
+    },
+    {
+      "name": "SAP UI5",
+      "category": "SAP",
+      "aliases": [
+        "sap ui5",
+        "sapui5",
+        "ui5"
+      ]
+    },
+    {
+      "name": "SAP SuccessFactors",
+      "category": "SAP",
+      "aliases": [
+        "sap successfactors",
+        "successfactors"
+      ]
+    },
+    {
+      "name": "SAP Ariba",
+      "category": "SAP",
+      "aliases": [
+        "sap ariba",
+        "ariba"
+      ]
+    },
+    {
+      "name": "SAP EWM",
+      "category": "SAP",
+      "aliases": [
+        "sap ewm"
+      ]
+    },
+    {
+      "name": "SAP CRM",
+      "category": "SAP",
+      "aliases": [
+        "sap crm"
+      ]
+    },
+    {
+      "name": "SAP HCM",
+      "category": "SAP",
+      "aliases": [
+        "sap hcm",
+        "sap hr"
+      ]
+    },
+    {
+      "name": "OData",
+      "category": "SAP",
+      "aliases": [
+        "odata"
+      ]
+    },
+    {
+      "name": "SAP RFC",
+      "category": "SAP",
+      "aliases": [
+        "sap rfc"
+      ]
+    },
+    {
+      "name": "IDoc",
+      "category": "SAP",
+      "aliases": [
+        "idoc"
+      ]
+    },
+    {
+      "name": "BAPI",
+      "category": "SAP",
+      "aliases": [
+        "bapi"
+      ]
+    },
+    {
+      "name": "CDS Views",
+      "category": "SAP",
+      "aliases": [
+        "cds views",
+        "cds view",
+        "abap cds"
+      ]
+    },
+    {
+      "name": "SAP CAP",
+      "category": "SAP",
+      "aliases": [
+        "sap cap"
+      ]
+    },
+    {
+      "name": "ERP",
+      "category": "ERP",
+      "aliases": [
+        "erp"
+      ]
+    },
+    {
+      "name": "Microsoft Dynamics",
+      "category": "ERP",
+      "aliases": [
+        "microsoft dynamics",
+        "dynamics 365",
+        "dynamics crm"
+      ]
+    },
+    {
+      "name": "Salesforce",
+      "category": "ERP",
+      "aliases": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "Oracle ERP",
+      "category": "ERP",
+      "aliases": [
+        "oracle erp",
+        "oracle ebs"
+      ]
+    },
+    {
+      "name": "SharePoint",
+      "category": "ERP",
+      "aliases": [
+        "sharepoint",
+        "share point"
+      ]
+    },
+    {
+      "name": "Power Automate",
+      "category": "ERP",
+      "aliases": [
+        "power automate",
+        "powerautomate"
+      ]
+    },
+    {
+      "name": "Business Analysis",
+      "category": "Business Analysis",
+      "aliases": [
+        "business analysis",
+        "business analyst",
+        "iş analizi",
+        "is analizi"
+      ]
+    },
+    {
+      "name": "Requirements Engineering",
+      "category": "Business Analysis",
+      "aliases": [
+        "requirements engineering",
+        "gereksinim mühendisliği",
+        "gereksinim analizi",
+        "gereksinim muhendisligi"
+      ]
+    },
+    {
+      "name": "BPMN",
+      "category": "Business Analysis",
+      "aliases": [
+        "bpmn"
+      ]
+    },
+    {
+      "name": "UML",
+      "category": "Business Analysis",
+      "aliases": [
+        "uml"
+      ]
+    },
+    {
+      "name": "Agile",
+      "category": "Business Analysis",
+      "aliases": [
+        "agile",
+        "çevik yazılım",
+        "cevik yazilim"
+      ]
+    },
+    {
+      "name": "Scrum",
+      "category": "Business Analysis",
+      "aliases": [
+        "scrum"
+      ]
+    },
+    {
+      "name": "Kanban",
+      "category": "Business Analysis",
+      "aliases": [
+        "kanban"
+      ]
+    },
+    {
+      "name": "Jira",
+      "category": "Business Analysis",
+      "aliases": [
+        "jira"
+      ]
+    },
+    {
+      "name": "Confluence",
+      "category": "Business Analysis",
+      "aliases": [
+        "confluence"
+      ]
+    },
+    {
+      "name": "Stakeholder Management",
+      "category": "Business Analysis",
+      "aliases": [
+        "stakeholder management",
+        "paydaş yönetimi",
+        "paydas yonetimi"
+      ]
+    },
+    {
+      "name": "User Stories",
+      "category": "Business Analysis",
+      "aliases": [
+        "user stories",
+        "user story",
+        "kullanıcı hikayesi",
+        "kullanici hikayesi"
+      ]
+    },
+    {
+      "name": "Use Cases",
+      "category": "Business Analysis",
+      "aliases": [
+        "use cases",
+        "use case",
+        "kullanım senaryosu",
+        "kullanim senaryosu"
+      ]
+    },
+    {
+      "name": "Process Modeling",
+      "category": "Business Analysis",
+      "aliases": [
+        "process modeling",
+        "process modelling",
+        "süreç modelleme",
+        "surec modelleme"
+      ]
+    },
+    {
+      "name": "Business Intelligence",
+      "category": "Business Analysis",
+      "aliases": [
+        "business intelligence",
+        "iş zekası",
+        "is zekasi"
+      ]
+    },
+    {
+      "name": "Product Management",
+      "category": "Business Analysis",
+      "aliases": [
+        "product management",
+        "ürün yönetimi",
+        "urun yonetimi"
+      ]
+    },
+    {
+      "name": "Gap Analysis",
+      "category": "Business Analysis",
+      "aliases": [
+        "gap analysis",
+        "boşluk analizi",
+        "bosluk analizi"
+      ]
+    },
+    {
+      "name": "UAT",
+      "category": "Business Analysis",
+      "aliases": [
+        "uat",
+        "user acceptance testing"
+      ]
+    },
+    {
+      "name": "BRD",
+      "category": "Business Analysis",
+      "aliases": [
+        "brd",
+        "business requirements document"
+      ]
+    },
+    {
+      "name": "ITIL",
+      "category": "Business Analysis",
+      "aliases": [
+        "itil"
+      ]
+    },
+    {
+      "name": "COBIT",
+      "category": "Business Analysis",
+      "aliases": [
+        "cobit"
+      ]
+    },
+    {
+      "name": "Six Sigma",
+      "category": "Business Analysis",
+      "aliases": [
+        "six sigma"
+      ]
+    },
+    {
+      "name": "Selenium",
+      "category": "Quality",
+      "aliases": [
+        "selenium"
+      ]
+    },
+    {
+      "name": "Pytest",
+      "category": "Quality",
+      "aliases": [
+        "pytest",
+        "py.test"
+      ]
+    },
+    {
+      "name": "JUnit",
+      "category": "Quality",
+      "aliases": [
+        "junit"
+      ]
+    },
+    {
+      "name": "Cypress",
+      "category": "Quality",
+      "aliases": [
+        "cypress"
+      ]
+    },
+    {
+      "name": "Playwright",
+      "category": "Quality",
+      "aliases": [
+        "playwright"
+      ]
+    },
+    {
+      "name": "Postman",
+      "category": "Quality",
+      "aliases": [
+        "postman"
+      ]
+    },
+    {
+      "name": "Appium",
+      "category": "Quality",
+      "aliases": [
+        "appium"
+      ]
+    },
+    {
+      "name": "Robot Framework",
+      "category": "Quality",
+      "aliases": [
+        "robot framework"
+      ]
+    },
+    {
+      "name": "Cucumber",
+      "category": "Quality",
+      "aliases": [
+        "cucumber"
+      ]
+    },
+    {
+      "name": "TestNG",
+      "category": "Quality",
+      "aliases": [
+        "testng"
+      ]
+    },
+    {
+      "name": "Quality Assurance",
+      "category": "Quality",
+      "aliases": [
+        "quality assurance",
+        "qa"
+      ]
+    },
+    {
+      "name": "React Native",
+      "category": "Mobile",
+      "aliases": [
+        "react native",
+        "react-native"
+      ]
+    },
+    {
+      "name": "Flutter",
+      "category": "Mobile",
+      "aliases": [
+        "flutter"
+      ]
+    },
+    {
+      "name": "Android",
+      "category": "Mobile",
+      "aliases": [
+        "android"
+      ]
+    },
+    {
+      "name": "iOS",
+      "category": "Mobile",
+      "aliases": [
+        "ios"
+      ]
+    },
+    {
+      "name": "OAuth",
+      "category": "Security",
+      "aliases": [
+        "oauth",
+        "oauth2",
+        "oauth 2"
+      ]
+    },
+    {
+      "name": "JWT",
+      "category": "Security",
+      "aliases": [
+        "jwt",
+        "json web token"
+      ]
+    },
+    {
+      "name": "OpenAPI",
+      "category": "Security",
+      "aliases": [
+        "openapi",
+        "open api",
+        "swagger"
+      ]
+    },
+    {
+      "name": "Active Directory",
+      "category": "Security",
+      "aliases": [
+        "active directory"
+      ]
+    },
+    {
+      "name": "LDAP",
+      "category": "Security",
+      "aliases": [
+        "ldap"
+      ]
+    },
+    {
+      "name": "SAML",
+      "category": "Security",
+      "aliases": [
+        "saml"
+      ]
+    },
+    {
+      "name": "Artifactory",
+      "category": "Security",
+      "aliases": [
+        "artifactory"
+      ]
+    },
+    {
+      "name": "Beautiful Soup",
+      "category": "Data",
+      "aliases": [
+        "beautifulsoup",
+        "beautiful soup"
+      ]
+    },
+    {
+      "name": "Clojure",
+      "category": "Programming languages",
+      "aliases": [
+        "clojure",
+        "clojure language"
+      ]
+    },
+    {
+      "name": "F#",
+      "category": "Programming languages",
+      "aliases": [
+        "f#",
+        "fsharp",
+        "f sharp"
+      ]
+    },
+    {
+      "name": "Erlang",
+      "category": "Programming languages",
+      "aliases": [
+        "erlang"
+      ]
+    },
+    {
+      "name": "Solidity",
+      "category": "Programming languages",
+      "aliases": [
+        "solidity"
+      ]
+    },
+    {
+      "name": "Apex",
+      "category": "Programming languages",
+      "aliases": [
+        "salesforce apex",
+        "apex language"
+      ]
+    },
+    {
+      "name": "Fortran",
+      "category": "Programming languages",
+      "aliases": [
+        "fortran"
+      ]
+    },
+    {
+      "name": "Ada",
+      "category": "Programming languages",
+      "aliases": [
+        "ada language"
+      ]
+    },
+    {
+      "name": "OCaml",
+      "category": "Programming languages",
+      "aliases": [
+        "ocaml"
+      ]
+    },
+    {
+      "name": "Zig",
+      "category": "Programming languages",
+      "aliases": [
+        "zig language",
+        "ziglang"
+      ]
+    },
+    {
+      "name": "Prolog",
+      "category": "Programming languages",
+      "aliases": [
+        "prolog"
+      ]
+    },
+    {
+      "name": "Scheme",
+      "category": "Programming languages",
+      "aliases": [
+        "scheme language"
+      ]
+    },
+    {
+      "name": "Common Lisp",
+      "category": "Programming languages",
+      "aliases": [
+        "common lisp",
+        "lisp"
+      ]
+    },
+    {
+      "name": "Elm",
+      "category": "Programming languages",
+      "aliases": [
+        "elm language"
+      ]
+    },
+    {
+      "name": "CoffeeScript",
+      "category": "Programming languages",
+      "aliases": [
+        "coffeescript",
+        "coffee script"
+      ]
+    },
+    {
+      "name": "Delphi",
+      "category": "Programming languages",
+      "aliases": [
+        "delphi",
+        "object pascal"
+      ]
+    },
+    {
+      "name": "Pascal",
+      "category": "Programming languages",
+      "aliases": [
+        "pascal"
+      ]
+    },
+    {
+      "name": "LabVIEW",
+      "category": "Programming languages",
+      "aliases": [
+        "labview"
+      ]
+    },
+    {
+      "name": "Stata",
+      "category": "Programming languages",
+      "aliases": [
+        "stata"
+      ]
+    },
+    {
+      "name": "SPSS",
+      "category": "Programming languages",
+      "aliases": [
+        "spss"
+      ]
+    },
+    {
+      "name": "Crystal",
+      "category": "Programming languages",
+      "aliases": [
+        "crystal language"
+      ]
+    },
+    {
+      "name": "Nim",
+      "category": "Programming languages",
+      "aliases": [
+        "nim language"
+      ]
+    },
+    {
+      "name": "Hack",
+      "category": "Programming languages",
+      "aliases": [
+        "hack language"
+      ]
+    },
+    {
+      "name": "ColdFusion",
+      "category": "Programming languages",
+      "aliases": [
+        "coldfusion",
+        "adobe coldfusion"
+      ]
+    },
+    {
+      "name": "ABAP Objects",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "abap objects",
+        "abap oo"
+      ]
+    },
+    {
+      "name": "Semantic HTML",
+      "category": "Frontend development",
+      "aliases": [
+        "semantic html",
+        "anlamsal html"
+      ]
+    },
+    {
+      "name": "CSS Grid",
+      "category": "Frontend development",
+      "aliases": [
+        "css grid",
+        "grid layout"
+      ]
+    },
+    {
+      "name": "React Hooks",
+      "category": "Frontend development",
+      "aliases": [
+        "react hooks",
+        "hooks api"
+      ]
+    },
+    {
+      "name": "Zustand",
+      "category": "Frontend development",
+      "aliases": [
+        "zustand"
+      ]
+    },
+    {
+      "name": "MobX",
+      "category": "Frontend development",
+      "aliases": [
+        "mobx"
+      ]
+    },
+    {
+      "name": "Material UI",
+      "category": "Frontend development",
+      "aliases": [
+        "material ui",
+        "mui"
+      ]
+    },
+    {
+      "name": "Chakra UI",
+      "category": "Frontend development",
+      "aliases": [
+        "chakra ui"
+      ]
+    },
+    {
+      "name": "Ant Design",
+      "category": "Frontend development",
+      "aliases": [
+        "ant design",
+        "antd"
+      ]
+    },
+    {
+      "name": "Styled Components",
+      "category": "Frontend development",
+      "aliases": [
+        "styled components"
+      ]
+    },
+    {
+      "name": "Storybook",
+      "category": "Frontend development",
+      "aliases": [
+        "storybook"
+      ]
+    },
+    {
+      "name": "Three.js",
+      "category": "Frontend development",
+      "aliases": [
+        "three.js",
+        "threejs"
+      ]
+    },
+    {
+      "name": "D3.js",
+      "category": "Frontend development",
+      "aliases": [
+        "d3.js",
+        "d3js"
+      ]
+    },
+    {
+      "name": "Chart.js",
+      "category": "Frontend development",
+      "aliases": [
+        "chart.js",
+        "chartjs"
+      ]
+    },
+    {
+      "name": "WebGL",
+      "category": "Frontend development",
+      "aliases": [
+        "webgl"
+      ]
+    },
+    {
+      "name": "Progressive Web Apps",
+      "category": "Frontend development",
+      "aliases": [
+        "progressive web app",
+        "pwa"
+      ]
+    },
+    {
+      "name": "Web Accessibility",
+      "category": "Frontend development",
+      "aliases": [
+        "web accessibility",
+        "wcag",
+        "erişilebilirlik"
+      ]
+    },
+    {
+      "name": "Responsive Design",
+      "category": "Frontend development",
+      "aliases": [
+        "responsive design",
+        "duyarlı tasarım"
+      ]
+    },
+    {
+      "name": "Figma",
+      "category": "Frontend development",
+      "aliases": [
+        "figma"
+      ]
+    },
+    {
+      "name": "Adobe XD",
+      "category": "Frontend development",
+      "aliases": [
+        "adobe xd"
+      ]
+    },
+    {
+      "name": "Sketch",
+      "category": "Frontend development",
+      "aliases": [
+        "sketch app"
+      ]
+    },
+    {
+      "name": "Babel",
+      "category": "Frontend development",
+      "aliases": [
+        "babel",
+        "babeljs"
+      ]
+    },
+    {
+      "name": "esbuild",
+      "category": "Frontend development",
+      "aliases": [
+        "esbuild"
+      ]
+    },
+    {
+      "name": "Rollup",
+      "category": "Frontend development",
+      "aliases": [
+        "rollup"
+      ]
+    },
+    {
+      "name": "Parcel",
+      "category": "Frontend development",
+      "aliases": [
+        "parcel bundler"
+      ]
+    },
+    {
+      "name": "Gatsby",
+      "category": "Frontend development",
+      "aliases": [
+        "gatsby",
+        "gatsbyjs"
+      ]
+    },
+    {
+      "name": "Remix",
+      "category": "Frontend development",
+      "aliases": [
+        "remix.run",
+        "remix js"
+      ]
+    },
+    {
+      "name": "Astro",
+      "category": "Frontend development",
+      "aliases": [
+        "astro framework"
+      ]
+    },
+    {
+      "name": "SolidJS",
+      "category": "Frontend development",
+      "aliases": [
+        "solidjs",
+        "solid.js"
+      ]
+    },
+    {
+      "name": "Qwik",
+      "category": "Frontend development",
+      "aliases": [
+        "qwik"
+      ]
+    },
+    {
+      "name": "Alpine.js",
+      "category": "Frontend development",
+      "aliases": [
+        "alpine.js",
+        "alpinejs"
+      ]
+    },
+    {
+      "name": "HTMX",
+      "category": "Frontend development",
+      "aliases": [
+        "htmx"
+      ]
+    },
+    {
+      "name": "Web Components",
+      "category": "Frontend development",
+      "aliases": [
+        "web components"
+      ]
+    },
+    {
+      "name": "PostCSS",
+      "category": "Frontend development",
+      "aliases": [
+        "postcss"
+      ]
+    },
+    {
+      "name": "Less",
+      "category": "Frontend development",
+      "aliases": [
+        "less css"
+      ]
+    },
+    {
+      "name": "Framer Motion",
+      "category": "Frontend development",
+      "aliases": [
+        "framer motion"
+      ]
+    },
+    {
+      "name": "Quarkus",
+      "category": "Backend development",
+      "aliases": [
+        "quarkus"
+      ]
+    },
+    {
+      "name": "Micronaut",
+      "category": "Backend development",
+      "aliases": [
+        "micronaut"
+      ]
+    },
+    {
+      "name": "Ktor",
+      "category": "Backend development",
+      "aliases": [
+        "ktor"
+      ]
+    },
+    {
+      "name": "Gin",
+      "category": "Backend development",
+      "aliases": [
+        "gin framework",
+        "gin gonic"
+      ]
+    },
+    {
+      "name": "Echo",
+      "category": "Backend development",
+      "aliases": [
+        "echo framework"
+      ]
+    },
+    {
+      "name": "Actix",
+      "category": "Backend development",
+      "aliases": [
+        "actix",
+        "actix web"
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "category": "Backend development",
+      "aliases": [
+        "phoenix framework"
+      ]
+    },
+    {
+      "name": "Symfony",
+      "category": "Backend development",
+      "aliases": [
+        "symfony"
+      ]
+    },
+    {
+      "name": "CodeIgniter",
+      "category": "Backend development",
+      "aliases": [
+        "codeigniter"
+      ]
+    },
+    {
+      "name": "Koa",
+      "category": "Backend development",
+      "aliases": [
+        "koa",
+        "koajs"
+      ]
+    },
+    {
+      "name": "Socket.IO",
+      "category": "Backend development",
+      "aliases": [
+        "socket.io",
+        "socketio"
+      ]
+    },
+    {
+      "name": "SignalR",
+      "category": "Backend development",
+      "aliases": [
+        "signalr"
+      ]
+    },
+    {
+      "name": "Prisma",
+      "category": "Backend development",
+      "aliases": [
+        "prisma orm"
+      ]
+    },
+    {
+      "name": "TypeORM",
+      "category": "Backend development",
+      "aliases": [
+        "typeorm"
+      ]
+    },
+    {
+      "name": "Sequelize",
+      "category": "Backend development",
+      "aliases": [
+        "sequelize"
+      ]
+    },
+    {
+      "name": "Mongoose",
+      "category": "Backend development",
+      "aliases": [
+        "mongoose"
+      ]
+    },
+    {
+      "name": "Alembic",
+      "category": "Backend development",
+      "aliases": [
+        "alembic"
+      ]
+    },
+    {
+      "name": "Flyway",
+      "category": "Backend development",
+      "aliases": [
+        "flyway"
+      ]
+    },
+    {
+      "name": "Liquibase",
+      "category": "Backend development",
+      "aliases": [
+        "liquibase"
+      ]
+    },
+    {
+      "name": "Gunicorn",
+      "category": "Backend development",
+      "aliases": [
+        "gunicorn"
+      ]
+    },
+    {
+      "name": "Uvicorn",
+      "category": "Backend development",
+      "aliases": [
+        "uvicorn"
+      ]
+    },
+    {
+      "name": "Apache Tomcat",
+      "category": "Backend development",
+      "aliases": [
+        "tomcat",
+        "apache tomcat"
+      ]
+    },
+    {
+      "name": "Caddy",
+      "category": "Backend development",
+      "aliases": [
+        "caddy"
+      ]
+    },
+    {
+      "name": "Traefik",
+      "category": "Backend development",
+      "aliases": [
+        "traefik"
+      ]
+    },
+    {
+      "name": "tRPC",
+      "category": "Backend development",
+      "aliases": [
+        "trpc"
+      ]
+    },
+    {
+      "name": "Hangfire",
+      "category": "Backend development",
+      "aliases": [
+        "hangfire"
+      ]
+    },
+    {
+      "name": "Dapper",
+      "category": "Backend development",
+      "aliases": [
+        "dapper"
+      ]
+    },
+    {
+      "name": "Sidekiq",
+      "category": "Backend development",
+      "aliases": [
+        "sidekiq"
+      ]
+    },
+    {
+      "name": "YOLO",
+      "category": "Computer vision",
+      "aliases": [
+        "yolo",
+        "yolov8",
+        "you only look once"
+      ]
+    },
+    {
+      "name": "Detectron",
+      "category": "Computer vision",
+      "aliases": [
+        "detectron",
+        "detectron2"
+      ]
+    },
+    {
+      "name": "MediaPipe",
+      "category": "Computer vision",
+      "aliases": [
+        "mediapipe"
+      ]
+    },
+    {
+      "name": "OpenVINO",
+      "category": "Computer vision",
+      "aliases": [
+        "openvino"
+      ]
+    },
+    {
+      "name": "Albumentations",
+      "category": "Computer vision",
+      "aliases": [
+        "albumentations"
+      ]
+    },
+    {
+      "name": "Stable Diffusion",
+      "category": "Deep learning",
+      "aliases": [
+        "stable diffusion"
+      ]
+    },
+    {
+      "name": "LoRA",
+      "category": "Deep learning",
+      "aliases": [
+        "lora"
+      ]
+    },
+    {
+      "name": "Convolutional Neural Networks",
+      "category": "Deep learning",
+      "aliases": [
+        "convolutional neural network",
+        "cnn"
+      ]
+    },
+    {
+      "name": "Recurrent Neural Networks",
+      "category": "Deep learning",
+      "aliases": [
+        "recurrent neural network",
+        "rnn"
+      ]
+    },
+    {
+      "name": "LSTM",
+      "category": "Deep learning",
+      "aliases": [
+        "lstm",
+        "long short term memory"
+      ]
+    },
+    {
+      "name": "Attention Mechanism",
+      "category": "Deep learning",
+      "aliases": [
+        "attention mechanism"
+      ]
+    },
+    {
+      "name": "Generative Adversarial Networks",
+      "category": "Deep learning",
+      "aliases": [
+        "generative adversarial network",
+        "gan"
+      ]
+    },
+    {
+      "name": "Transfer Learning",
+      "category": "Deep learning",
+      "aliases": [
+        "transfer learning"
+      ]
+    },
+    {
+      "name": "Fine Tuning",
+      "category": "Machine learning",
+      "aliases": [
+        "fine tuning",
+        "ince ayar"
+      ]
+    },
+    {
+      "name": "Embeddings",
+      "category": "Machine learning",
+      "aliases": [
+        "embeddings",
+        "gömüler"
+      ]
+    },
+    {
+      "name": "FAISS",
+      "category": "Machine learning",
+      "aliases": [
+        "faiss"
+      ]
+    },
+    {
+      "name": "Chroma",
+      "category": "Machine learning",
+      "aliases": [
+        "chroma db",
+        "chromadb"
+      ]
+    },
+    {
+      "name": "Pinecone",
+      "category": "Machine learning",
+      "aliases": [
+        "pinecone"
+      ]
+    },
+    {
+      "name": "Weaviate",
+      "category": "Machine learning",
+      "aliases": [
+        "weaviate"
+      ]
+    },
+    {
+      "name": "Qdrant",
+      "category": "Machine learning",
+      "aliases": [
+        "qdrant"
+      ]
+    },
+    {
+      "name": "Milvus",
+      "category": "Machine learning",
+      "aliases": [
+        "milvus"
+      ]
+    },
+    {
+      "name": "LlamaIndex",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "llamaindex",
+        "llama index"
+      ]
+    },
+    {
+      "name": "Named Entity Recognition",
+      "category": "NLP",
+      "aliases": [
+        "named entity recognition",
+        "ner",
+        "varlık tanıma"
+      ]
+    },
+    {
+      "name": "Sentiment Analysis",
+      "category": "NLP",
+      "aliases": [
+        "sentiment analysis",
+        "duygu analizi"
+      ]
+    },
+    {
+      "name": "Text Classification",
+      "category": "NLP",
+      "aliases": [
+        "text classification",
+        "metin sınıflandırma"
+      ]
+    },
+    {
+      "name": "Machine Translation",
+      "category": "NLP",
+      "aliases": [
+        "machine translation",
+        "makine çevirisi"
+      ]
+    },
+    {
+      "name": "Speech Recognition",
+      "category": "NLP",
+      "aliases": [
+        "speech recognition",
+        "konuşma tanıma"
+      ]
+    },
+    {
+      "name": "Whisper",
+      "category": "NLP",
+      "aliases": [
+        "openai whisper",
+        "whisper model"
+      ]
+    },
+    {
+      "name": "Text to Speech",
+      "category": "NLP",
+      "aliases": [
+        "text to speech",
+        "tts",
+        "metinden sese"
+      ]
+    },
+    {
+      "name": "Word2Vec",
+      "category": "NLP",
+      "aliases": [
+        "word2vec"
+      ]
+    },
+    {
+      "name": "Tokenization",
+      "category": "NLP",
+      "aliases": [
+        "tokenization"
+      ]
+    },
+    {
+      "name": "CatBoost",
+      "category": "Machine learning",
+      "aliases": [
+        "catboost"
+      ]
+    },
+    {
+      "name": "Prophet",
+      "category": "Machine learning",
+      "aliases": [
+        "prophet"
+      ]
+    },
+    {
+      "name": "Statsmodels",
+      "category": "Data science",
+      "aliases": [
+        "statsmodels"
+      ]
+    },
+    {
+      "name": "Optuna",
+      "category": "Machine learning",
+      "aliases": [
+        "optuna"
+      ]
+    },
+    {
+      "name": "Ray",
+      "category": "Machine learning",
+      "aliases": [
+        "ray framework"
+      ]
+    },
+    {
+      "name": "Kubeflow",
+      "category": "Machine learning",
+      "aliases": [
+        "kubeflow"
+      ]
+    },
+    {
+      "name": "Amazon SageMaker",
+      "category": "Machine learning",
+      "aliases": [
+        "sagemaker",
+        "amazon sagemaker"
+      ]
+    },
+    {
+      "name": "Vertex AI",
+      "category": "Machine learning",
+      "aliases": [
+        "vertex ai"
+      ]
+    },
+    {
+      "name": "Azure Machine Learning",
+      "category": "Machine learning",
+      "aliases": [
+        "azure machine learning",
+        "azure ml"
+      ]
+    },
+    {
+      "name": "AutoML",
+      "category": "Machine learning",
+      "aliases": [
+        "automl"
+      ]
+    },
+    {
+      "name": "Feature Store",
+      "category": "Machine learning",
+      "aliases": [
+        "feature store"
+      ]
+    },
+    {
+      "name": "Explainable AI",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "explainable ai",
+        "xai",
+        "açıklanabilir yapay zeka"
+      ]
+    },
+    {
+      "name": "SHAP",
+      "category": "Machine learning",
+      "aliases": [
+        "shap"
+      ]
+    },
+    {
+      "name": "Cross Validation",
+      "category": "Machine learning",
+      "aliases": [
+        "cross validation",
+        "çapraz doğrulama"
+      ]
+    },
+    {
+      "name": "Hyperparameter Tuning",
+      "category": "Machine learning",
+      "aliases": [
+        "hyperparameter tuning",
+        "hiperparametre"
+      ]
+    },
+    {
+      "name": "Polars",
+      "category": "Data science",
+      "aliases": [
+        "polars"
+      ]
+    },
+    {
+      "name": "Dask",
+      "category": "Data engineering",
+      "aliases": [
+        "dask"
+      ]
+    },
+    {
+      "name": "DuckDB",
+      "category": "Databases",
+      "aliases": [
+        "duckdb"
+      ]
+    },
+    {
+      "name": "ClickHouse",
+      "category": "Databases",
+      "aliases": [
+        "clickhouse"
+      ]
+    },
+    {
+      "name": "Apache Flink",
+      "category": "Data engineering",
+      "aliases": [
+        "apache flink",
+        "flink"
+      ]
+    },
+    {
+      "name": "Apache Beam",
+      "category": "Data engineering",
+      "aliases": [
+        "apache beam"
+      ]
+    },
+    {
+      "name": "Apache Hive",
+      "category": "Data engineering",
+      "aliases": [
+        "apache hive",
+        "hive"
+      ]
+    },
+    {
+      "name": "Trino",
+      "category": "Data engineering",
+      "aliases": [
+        "trino",
+        "presto sql"
+      ]
+    },
+    {
+      "name": "Apache Iceberg",
+      "category": "Data engineering",
+      "aliases": [
+        "apache iceberg",
+        "iceberg"
+      ]
+    },
+    {
+      "name": "Delta Lake",
+      "category": "Data engineering",
+      "aliases": [
+        "delta lake"
+      ]
+    },
+    {
+      "name": "Apache Hudi",
+      "category": "Data engineering",
+      "aliases": [
+        "apache hudi",
+        "hudi"
+      ]
+    },
+    {
+      "name": "Parquet",
+      "category": "Data engineering",
+      "aliases": [
+        "parquet",
+        "apache parquet"
+      ]
+    },
+    {
+      "name": "Avro",
+      "category": "Data engineering",
+      "aliases": [
+        "avro",
+        "apache avro"
+      ]
+    },
+    {
+      "name": "Data Warehouse",
+      "category": "Data engineering",
+      "aliases": [
+        "data warehouse",
+        "veri ambarı"
+      ]
+    },
+    {
+      "name": "Data Lake",
+      "category": "Data engineering",
+      "aliases": [
+        "data lake",
+        "veri gölü"
+      ]
+    },
+    {
+      "name": "Data Modeling",
+      "category": "Data engineering",
+      "aliases": [
+        "data modeling",
+        "veri modelleme"
+      ]
+    },
+    {
+      "name": "Dimensional Modeling",
+      "category": "Data engineering",
+      "aliases": [
+        "dimensional modeling",
+        "boyutsal modelleme"
+      ]
+    },
+    {
+      "name": "Data Governance",
+      "category": "Data engineering",
+      "aliases": [
+        "data governance",
+        "veri yönetişimi"
+      ]
+    },
+    {
+      "name": "Data Quality",
+      "category": "Data engineering",
+      "aliases": [
+        "data quality",
+        "veri kalitesi"
+      ]
+    },
+    {
+      "name": "Great Expectations",
+      "category": "Data engineering",
+      "aliases": [
+        "great expectations"
+      ]
+    },
+    {
+      "name": "Airbyte",
+      "category": "Data engineering",
+      "aliases": [
+        "airbyte"
+      ]
+    },
+    {
+      "name": "Fivetran",
+      "category": "Data engineering",
+      "aliases": [
+        "fivetran"
+      ]
+    },
+    {
+      "name": "Dagster",
+      "category": "Data engineering",
+      "aliases": [
+        "dagster"
+      ]
+    },
+    {
+      "name": "Prefect",
+      "category": "Data engineering",
+      "aliases": [
+        "prefect"
+      ]
+    },
+    {
+      "name": "PySpark",
+      "category": "Data engineering",
+      "aliases": [
+        "pyspark"
+      ]
+    },
+    {
+      "name": "Looker",
+      "category": "Data science",
+      "aliases": [
+        "looker"
+      ]
+    },
+    {
+      "name": "Metabase",
+      "category": "Data science",
+      "aliases": [
+        "metabase"
+      ]
+    },
+    {
+      "name": "Apache Superset",
+      "category": "Data science",
+      "aliases": [
+        "apache superset",
+        "superset"
+      ]
+    },
+    {
+      "name": "CockroachDB",
+      "category": "Databases",
+      "aliases": [
+        "cockroachdb",
+        "cockroach db"
+      ]
+    },
+    {
+      "name": "CouchDB",
+      "category": "Databases",
+      "aliases": [
+        "couchdb"
+      ]
+    },
+    {
+      "name": "InfluxDB",
+      "category": "Databases",
+      "aliases": [
+        "influxdb"
+      ]
+    },
+    {
+      "name": "TimescaleDB",
+      "category": "Databases",
+      "aliases": [
+        "timescaledb"
+      ]
+    },
+    {
+      "name": "Amazon Aurora",
+      "category": "Databases",
+      "aliases": [
+        "amazon aurora",
+        "aurora"
+      ]
+    },
+    {
+      "name": "Amazon RDS",
+      "category": "Cloud computing",
+      "aliases": [
+        "amazon rds"
+      ]
+    },
+    {
+      "name": "Cosmos DB",
+      "category": "Databases",
+      "aliases": [
+        "cosmos db",
+        "azure cosmos"
+      ]
+    },
+    {
+      "name": "IBM Db2",
+      "category": "Databases",
+      "aliases": [
+        "db2",
+        "ibm db2"
+      ]
+    },
+    {
+      "name": "Teradata",
+      "category": "Databases",
+      "aliases": [
+        "teradata"
+      ]
+    },
+    {
+      "name": "Memcached",
+      "category": "Databases",
+      "aliases": [
+        "memcached"
+      ]
+    },
+    {
+      "name": "Amazon EKS",
+      "category": "Cloud computing",
+      "aliases": [
+        "amazon eks",
+        "eks"
+      ]
+    },
+    {
+      "name": "Amazon ECS",
+      "category": "Cloud computing",
+      "aliases": [
+        "amazon ecs",
+        "ecs"
+      ]
+    },
+    {
+      "name": "AWS Fargate",
+      "category": "Cloud computing",
+      "aliases": [
+        "fargate",
+        "aws fargate"
+      ]
+    },
+    {
+      "name": "Azure Kubernetes Service",
+      "category": "Cloud computing",
+      "aliases": [
+        "azure kubernetes service",
+        "aks"
+      ]
+    },
+    {
+      "name": "Google Kubernetes Engine",
+      "category": "Cloud computing",
+      "aliases": [
+        "google kubernetes engine",
+        "gke"
+      ]
+    },
+    {
+      "name": "Cloud Run",
+      "category": "Cloud computing",
+      "aliases": [
+        "cloud run"
+      ]
+    },
+    {
+      "name": "Cloud Functions",
+      "category": "Cloud computing",
+      "aliases": [
+        "cloud functions"
+      ]
+    },
+    {
+      "name": "AWS IAM",
+      "category": "Cloud computing",
+      "aliases": [
+        "aws iam"
+      ]
+    },
+    {
+      "name": "Amazon CloudWatch",
+      "category": "Cloud computing",
+      "aliases": [
+        "cloudwatch",
+        "amazon cloudwatch"
+      ]
+    },
+    {
+      "name": "Amazon SQS",
+      "category": "Cloud computing",
+      "aliases": [
+        "amazon sqs",
+        "sqs"
+      ]
+    },
+    {
+      "name": "Amazon SNS",
+      "category": "Cloud computing",
+      "aliases": [
+        "amazon sns",
+        "sns"
+      ]
+    },
+    {
+      "name": "AWS Kinesis",
+      "category": "Cloud computing",
+      "aliases": [
+        "kinesis",
+        "aws kinesis"
+      ]
+    },
+    {
+      "name": "Azure Functions",
+      "category": "Cloud computing",
+      "aliases": [
+        "azure functions"
+      ]
+    },
+    {
+      "name": "Azure Data Factory",
+      "category": "Cloud computing",
+      "aliases": [
+        "azure data factory"
+      ]
+    },
+    {
+      "name": "Azure Synapse",
+      "category": "Cloud computing",
+      "aliases": [
+        "azure synapse"
+      ]
+    },
+    {
+      "name": "DigitalOcean",
+      "category": "Cloud computing",
+      "aliases": [
+        "digitalocean"
+      ]
+    },
+    {
+      "name": "Heroku",
+      "category": "Cloud computing",
+      "aliases": [
+        "heroku"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "category": "Cloud computing",
+      "aliases": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "Netlify",
+      "category": "Cloud computing",
+      "aliases": [
+        "netlify"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "category": "Cloud computing",
+      "aliases": [
+        "cloudflare"
+      ]
+    },
+    {
+      "name": "OpenShift",
+      "category": "Cloud computing",
+      "aliases": [
+        "openshift"
+      ]
+    },
+    {
+      "name": "Amazon API Gateway",
+      "category": "Cloud computing",
+      "aliases": [
+        "api gateway",
+        "amazon api gateway"
+      ]
+    },
+    {
+      "name": "Argo CD",
+      "category": "DevOps",
+      "aliases": [
+        "argo cd",
+        "argocd"
+      ]
+    },
+    {
+      "name": "Flux CD",
+      "category": "DevOps",
+      "aliases": [
+        "flux cd",
+        "fluxcd"
+      ]
+    },
+    {
+      "name": "GitOps",
+      "category": "DevOps",
+      "aliases": [
+        "gitops"
+      ]
+    },
+    {
+      "name": "CircleCI",
+      "category": "DevOps",
+      "aliases": [
+        "circleci"
+      ]
+    },
+    {
+      "name": "TeamCity",
+      "category": "DevOps",
+      "aliases": [
+        "teamcity"
+      ]
+    },
+    {
+      "name": "Octopus Deploy",
+      "category": "DevOps",
+      "aliases": [
+        "octopus deploy"
+      ]
+    },
+    {
+      "name": "Packer",
+      "category": "DevOps",
+      "aliases": [
+        "hashicorp packer"
+      ]
+    },
+    {
+      "name": "Vagrant",
+      "category": "DevOps",
+      "aliases": [
+        "vagrant"
+      ]
+    },
+    {
+      "name": "Puppet",
+      "category": "DevOps",
+      "aliases": [
+        "puppet"
+      ]
+    },
+    {
+      "name": "Chef",
+      "category": "DevOps",
+      "aliases": [
+        "chef infra",
+        "progress chef"
+      ]
+    },
+    {
+      "name": "Podman",
+      "category": "DevOps",
+      "aliases": [
+        "podman"
+      ]
+    },
+    {
+      "name": "Docker Compose",
+      "category": "DevOps",
+      "aliases": [
+        "docker compose"
+      ]
+    },
+    {
+      "name": "Kustomize",
+      "category": "DevOps",
+      "aliases": [
+        "kustomize"
+      ]
+    },
+    {
+      "name": "OpenTelemetry",
+      "category": "DevOps",
+      "aliases": [
+        "opentelemetry"
+      ]
+    },
+    {
+      "name": "Jaeger",
+      "category": "DevOps",
+      "aliases": [
+        "jaeger"
+      ]
+    },
+    {
+      "name": "Loki",
+      "category": "DevOps",
+      "aliases": [
+        "grafana loki"
+      ]
+    },
+    {
+      "name": "Sentry",
+      "category": "DevOps",
+      "aliases": [
+        "sentry"
+      ]
+    },
+    {
+      "name": "New Relic",
+      "category": "DevOps",
+      "aliases": [
+        "new relic"
+      ]
+    },
+    {
+      "name": "PagerDuty",
+      "category": "DevOps",
+      "aliases": [
+        "pagerduty"
+      ]
+    },
+    {
+      "name": "k6",
+      "category": "Software testing",
+      "aliases": [
+        "k6",
+        "grafana k6"
+      ]
+    },
+    {
+      "name": "JMeter",
+      "category": "Software testing",
+      "aliases": [
+        "jmeter",
+        "apache jmeter"
+      ]
+    },
+    {
+      "name": "Gatling",
+      "category": "Software testing",
+      "aliases": [
+        "gatling"
+      ]
+    },
+    {
+      "name": "Locust",
+      "category": "Software testing",
+      "aliases": [
+        "locust"
+      ]
+    },
+    {
+      "name": "HAProxy",
+      "category": "DevOps",
+      "aliases": [
+        "haproxy"
+      ]
+    },
+    {
+      "name": "Site Reliability Engineering",
+      "category": "DevOps",
+      "aliases": [
+        "site reliability engineering",
+        "sre"
+      ]
+    },
+    {
+      "name": "OWASP",
+      "category": "Cybersecurity",
+      "aliases": [
+        "owasp"
+      ]
+    },
+    {
+      "name": "Penetration Testing",
+      "category": "Cybersecurity",
+      "aliases": [
+        "penetration testing",
+        "sızma testi"
+      ]
+    },
+    {
+      "name": "Burp Suite",
+      "category": "Cybersecurity",
+      "aliases": [
+        "burp suite",
+        "burp"
+      ]
+    },
+    {
+      "name": "Wireshark",
+      "category": "Cybersecurity",
+      "aliases": [
+        "wireshark"
+      ]
+    },
+    {
+      "name": "Nmap",
+      "category": "Cybersecurity",
+      "aliases": [
+        "nmap"
+      ]
+    },
+    {
+      "name": "SIEM",
+      "category": "Cybersecurity",
+      "aliases": [
+        "siem"
+      ]
+    },
+    {
+      "name": "Zero Trust",
+      "category": "Cybersecurity",
+      "aliases": [
+        "zero trust"
+      ]
+    },
+    {
+      "name": "TLS",
+      "category": "Cybersecurity",
+      "aliases": [
+        "tls"
+      ]
+    },
+    {
+      "name": "ISO 27001",
+      "category": "Cybersecurity",
+      "aliases": [
+        "iso 27001",
+        "iso27001"
+      ]
+    },
+    {
+      "name": "KVKK",
+      "category": "Cybersecurity",
+      "aliases": [
+        "kvkk"
+      ]
+    },
+    {
+      "name": "GDPR",
+      "category": "Cybersecurity",
+      "aliases": [
+        "gdpr"
+      ]
+    },
+    {
+      "name": "NIST Cybersecurity",
+      "category": "Cybersecurity",
+      "aliases": [
+        "nist cybersecurity framework",
+        "nist csf"
+      ]
+    },
+    {
+      "name": "Threat Modeling",
+      "category": "Cybersecurity",
+      "aliases": [
+        "threat modeling",
+        "tehdit modelleme"
+      ]
+    },
+    {
+      "name": "SAST",
+      "category": "Cybersecurity",
+      "aliases": [
+        "sast"
+      ]
+    },
+    {
+      "name": "DAST",
+      "category": "Cybersecurity",
+      "aliases": [
+        "dast"
+      ]
+    },
+    {
+      "name": "Web Application Firewall",
+      "category": "Cybersecurity",
+      "aliases": [
+        "web application firewall",
+        "waf"
+      ]
+    },
+    {
+      "name": "Keycloak",
+      "category": "Cybersecurity",
+      "aliases": [
+        "keycloak"
+      ]
+    },
+    {
+      "name": "SAP QM",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap qm"
+      ]
+    },
+    {
+      "name": "SAP PM",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap pm"
+      ]
+    },
+    {
+      "name": "SAP PS",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap ps"
+      ]
+    },
+    {
+      "name": "SAP WM",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap wm"
+      ]
+    },
+    {
+      "name": "SAP TM",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap tm"
+      ]
+    },
+    {
+      "name": "SAP Basis",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap basis"
+      ]
+    },
+    {
+      "name": "SAP NetWeaver",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap netweaver",
+        "netweaver"
+      ]
+    },
+    {
+      "name": "SAP Analytics Cloud",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap analytics cloud"
+      ]
+    },
+    {
+      "name": "SAP Integration Suite",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap integration suite"
+      ]
+    },
+    {
+      "name": "SAP CPI",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap cpi",
+        "cloud platform integration"
+      ]
+    },
+    {
+      "name": "SAP PI",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap pi",
+        "sap po",
+        "process orchestration"
+      ]
+    },
+    {
+      "name": "SAP GUI",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap gui"
+      ]
+    },
+    {
+      "name": "LSMW",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "lsmw"
+      ]
+    },
+    {
+      "name": "BDC",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "batch data communication",
+        "bdc"
+      ]
+    },
+    {
+      "name": "BADI",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "badi"
+      ]
+    },
+    {
+      "name": "User Exits",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "user exit",
+        "user exits"
+      ]
+    },
+    {
+      "name": "ALV",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "alv",
+        "abap list viewer"
+      ]
+    },
+    {
+      "name": "Web Dynpro",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "web dynpro"
+      ]
+    },
+    {
+      "name": "SAP MDG",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap mdg"
+      ]
+    },
+    {
+      "name": "SAP IBP",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap ibp"
+      ]
+    },
+    {
+      "name": "SAP Concur",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap concur"
+      ]
+    },
+    {
+      "name": "RAP",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "restful abap",
+        "abap rap"
+      ]
+    },
+    {
+      "name": "Odoo",
+      "category": "ERP systems",
+      "aliases": [
+        "odoo"
+      ]
+    },
+    {
+      "name": "NetSuite",
+      "category": "ERP systems",
+      "aliases": [
+        "netsuite",
+        "oracle netsuite"
+      ]
+    },
+    {
+      "name": "Workday",
+      "category": "ERP systems",
+      "aliases": [
+        "workday"
+      ]
+    },
+    {
+      "name": "JD Edwards",
+      "category": "ERP systems",
+      "aliases": [
+        "jd edwards",
+        "jdedwards"
+      ]
+    },
+    {
+      "name": "PeopleSoft",
+      "category": "ERP systems",
+      "aliases": [
+        "peoplesoft"
+      ]
+    },
+    {
+      "name": "Infor",
+      "category": "ERP systems",
+      "aliases": [
+        "infor erp",
+        "infor"
+      ]
+    },
+    {
+      "name": "Epicor",
+      "category": "ERP systems",
+      "aliases": [
+        "epicor"
+      ]
+    },
+    {
+      "name": "Sage ERP",
+      "category": "ERP systems",
+      "aliases": [
+        "sage erp",
+        "sage x3"
+      ]
+    },
+    {
+      "name": "Oracle Fusion",
+      "category": "ERP systems",
+      "aliases": [
+        "oracle fusion"
+      ]
+    },
+    {
+      "name": "Dynamics 365 Finance",
+      "category": "ERP systems",
+      "aliases": [
+        "dynamics 365 finance",
+        "d365 finance"
+      ]
+    },
+    {
+      "name": "PRINCE2",
+      "category": "Project management",
+      "aliases": [
+        "prince2"
+      ]
+    },
+    {
+      "name": "PMP",
+      "category": "Project management",
+      "aliases": [
+        "pmp",
+        "project management professional"
+      ]
+    },
+    {
+      "name": "PMBOK",
+      "category": "Project management",
+      "aliases": [
+        "pmbok"
+      ]
+    },
+    {
+      "name": "SAFe",
+      "category": "Project management",
+      "aliases": [
+        "safe",
+        "scaled agile framework"
+      ]
+    },
+    {
+      "name": "OKR",
+      "category": "Project management",
+      "aliases": [
+        "okr",
+        "objectives and key results"
+      ]
+    },
+    {
+      "name": "KPI",
+      "category": "Business Analysis",
+      "aliases": [
+        "kpi",
+        "key performance indicator",
+        "anahtar performans göstergesi"
+      ]
+    },
+    {
+      "name": "RACI",
+      "category": "Project management",
+      "aliases": [
+        "raci"
+      ]
+    },
+    {
+      "name": "MoSCoW",
+      "category": "Business Analysis",
+      "aliases": [
+        "moscow prioritization",
+        "moscow yöntemi"
+      ]
+    },
+    {
+      "name": "Risk Management",
+      "category": "Project management",
+      "aliases": [
+        "risk management",
+        "risk yönetimi"
+      ]
+    },
+    {
+      "name": "Change Management",
+      "category": "Project management",
+      "aliases": [
+        "change management",
+        "değişim yönetimi"
+      ]
+    },
+    {
+      "name": "Scope Management",
+      "category": "Project management",
+      "aliases": [
+        "scope management",
+        "kapsam yönetimi"
+      ]
+    },
+    {
+      "name": "RAID Log",
+      "category": "Project management",
+      "aliases": [
+        "raid log"
+      ]
+    },
+    {
+      "name": "Sprint Planning",
+      "category": "Project management",
+      "aliases": [
+        "sprint planning",
+        "sprint planlama"
+      ]
+    },
+    {
+      "name": "Waterfall",
+      "category": "Project management",
+      "aliases": [
+        "waterfall",
+        "şelale"
+      ]
+    },
+    {
+      "name": "Lean",
+      "category": "Project management",
+      "aliases": [
+        "lean methodology",
+        "yalın"
+      ]
+    },
+    {
+      "name": "Kaizen",
+      "category": "Project management",
+      "aliases": [
+        "kaizen"
+      ]
+    },
+    {
+      "name": "Vendor Management",
+      "category": "Project management",
+      "aliases": [
+        "vendor management",
+        "tedarikçi yönetimi"
+      ]
+    },
+    {
+      "name": "Unit Testing",
+      "category": "Software testing",
+      "aliases": [
+        "unit testing",
+        "birim testi"
+      ]
+    },
+    {
+      "name": "Integration Testing",
+      "category": "Software testing",
+      "aliases": [
+        "integration testing",
+        "entegrasyon testi"
+      ]
+    },
+    {
+      "name": "End to End Testing",
+      "category": "Software testing",
+      "aliases": [
+        "end to end testing",
+        "uçtan uca test"
+      ]
+    },
+    {
+      "name": "Regression Testing",
+      "category": "Software testing",
+      "aliases": [
+        "regression testing",
+        "regresyon testi"
+      ]
+    },
+    {
+      "name": "Performance Testing",
+      "category": "Software testing",
+      "aliases": [
+        "performance testing",
+        "performans testi"
+      ]
+    },
+    {
+      "name": "Test Driven Development",
+      "category": "Software testing",
+      "aliases": [
+        "test driven development",
+        "tdd"
+      ]
+    },
+    {
+      "name": "Behavior Driven Development",
+      "category": "Software testing",
+      "aliases": [
+        "behavior driven development",
+        "bdd"
+      ]
+    },
+    {
+      "name": "API Testing",
+      "category": "Software testing",
+      "aliases": [
+        "api testing",
+        "api testi"
+      ]
+    },
+    {
+      "name": "Manual Testing",
+      "category": "Software testing",
+      "aliases": [
+        "manual testing",
+        "manuel test"
+      ]
+    },
+    {
+      "name": "TestRail",
+      "category": "Software testing",
+      "aliases": [
+        "testrail"
+      ]
+    },
+    {
+      "name": "Zephyr",
+      "category": "Software testing",
+      "aliases": [
+        "zephyr"
+      ]
+    },
+    {
+      "name": "Contract Testing",
+      "category": "Software testing",
+      "aliases": [
+        "contract testing",
+        "sözleşme testi"
+      ]
+    },
+    {
+      "name": "Accessibility Testing",
+      "category": "Software testing",
+      "aliases": [
+        "accessibility testing"
+      ]
+    },
+    {
+      "name": "Defect Management",
+      "category": "Software testing",
+      "aliases": [
+        "defect management",
+        "hata yönetimi"
+      ]
+    },
+    {
+      "name": "Communication",
+      "category": "Professional skills",
+      "aliases": [
+        "written communication",
+        "sözlü iletişim",
+        "yazılı iletişim"
+      ]
+    },
+    {
+      "name": "Teamwork",
+      "category": "Professional skills",
+      "aliases": [
+        "teamwork",
+        "takım çalışması"
+      ]
+    },
+    {
+      "name": "Problem Solving",
+      "category": "Professional skills",
+      "aliases": [
+        "problem solving",
+        "problem çözme"
+      ]
+    },
+    {
+      "name": "Critical Thinking",
+      "category": "Professional skills",
+      "aliases": [
+        "critical thinking",
+        "eleştirel düşünme"
+      ]
+    },
+    {
+      "name": "Time Management",
+      "category": "Professional skills",
+      "aliases": [
+        "time management",
+        "zaman yönetimi"
+      ]
+    },
+    {
+      "name": "Presentation Skills",
+      "category": "Professional skills",
+      "aliases": [
+        "presentation skills",
+        "sunum becerisi"
+      ]
+    },
+    {
+      "name": "Negotiation",
+      "category": "Professional skills",
+      "aliases": [
+        "negotiation",
+        "müzakere"
+      ]
+    },
+    {
+      "name": "Mentoring",
+      "category": "Professional skills",
+      "aliases": [
+        "mentoring",
+        "mentorluk"
+      ]
+    },
+    {
+      "name": "Leadership",
+      "category": "Professional skills",
+      "aliases": [
+        "leadership",
+        "liderlik"
+      ]
+    },
+    {
+      "name": "Documentation",
+      "category": "Professional skills",
+      "aliases": [
+        "technical documentation",
+        "teknik dokümantasyon"
+      ]
+    },
+    {
+      "name": "Analytical Thinking",
+      "category": "Professional skills",
+      "aliases": [
+        "analytical thinking",
+        "analitik düşünme"
+      ]
+    },
+    {
+      "name": "Conflict Resolution",
+      "category": "Professional skills",
+      "aliases": [
+        "conflict resolution",
+        "çatışma yönetimi"
+      ]
+    },
+    {
+      "name": "Facilitation",
+      "category": "Professional skills",
+      "aliases": [
+        "facilitation",
+        "kolaylaştırıcılık"
+      ]
+    },
+    {
+      "name": "Customer Focus",
+      "category": "Professional skills",
+      "aliases": [
+        "customer focus",
+        "müşteri odaklılık"
+      ]
+    },
+    {
+      "name": "Attention to Detail",
+      "category": "Professional skills",
+      "aliases": [
+        "attention to detail",
+        "detaylara dikkat"
+      ]
+    },
+    {
+      "name": "Wireframing",
+      "category": "Business Analysis",
+      "aliases": [
+        "wireframing",
+        "tel kafes"
+      ]
+    },
+    {
+      "name": "Prototyping",
+      "category": "Business Analysis",
+      "aliases": [
+        "prototyping",
+        "prototipleme"
+      ]
+    },
+    {
+      "name": "Journey Mapping",
+      "category": "Business Analysis",
+      "aliases": [
+        "journey mapping",
+        "yolculuk haritası"
+      ]
+    },
+    {
+      "name": "Acceptance Criteria",
+      "category": "Business Analysis",
+      "aliases": [
+        "acceptance criteria",
+        "kabul kriterleri"
+      ]
+    },
+    {
+      "name": "BABOK",
+      "category": "Business Analysis",
+      "aliases": [
+        "babok"
+      ]
+    },
+    {
+      "name": "Business Case",
+      "category": "Business Analysis",
+      "aliases": [
+        "business case",
+        "iş gerekçesi"
+      ]
+    },
+    {
+      "name": "SWOT",
+      "category": "Business Analysis",
+      "aliases": [
+        "swot"
+      ]
+    },
+    {
+      "name": "SIPOC",
+      "category": "Business Analysis",
+      "aliases": [
+        "sipoc"
+      ]
+    },
+    {
+      "name": "Process Mapping",
+      "category": "Business Analysis",
+      "aliases": [
+        "process mapping",
+        "süreç haritalama"
+      ]
+    },
+    {
+      "name": "Workshop Facilitation",
+      "category": "Business Analysis",
+      "aliases": [
+        "workshop facilitation"
+      ]
+    },
+    {
+      "name": "Requirements Traceability",
+      "category": "Business Analysis",
+      "aliases": [
+        "requirements traceability",
+        "gereksinim izlenebilirliği"
+      ]
+    },
+    {
+      "name": "Backlog Refinement",
+      "category": "Project management",
+      "aliases": [
+        "backlog refinement",
+        "backlog iyileştirme"
+      ]
+    },
+    {
+      "name": "Product Owner",
+      "category": "Project management",
+      "aliases": [
+        "product owner",
+        "ürün sahibi"
+      ]
+    },
+    {
+      "name": "Scrum Master",
+      "category": "Project management",
+      "aliases": [
+        "scrum master"
+      ]
+    },
+    {
+      "name": "Cost Benefit Analysis",
+      "category": "Business Analysis",
+      "aliases": [
+        "cost benefit analysis",
+        "maliyet fayda analizi"
+      ]
+    },
+    {
+      "name": "Service Design",
+      "category": "Business Analysis",
+      "aliases": [
+        "service design",
+        "hizmet tasarımı"
+      ]
+    },
+    {
+      "name": "Data Visualization",
+      "category": "Data science",
+      "aliases": [
+        "data visualization",
+        "veri görselleştirme"
+      ]
+    },
+    {
+      "name": "Hypothesis Testing",
+      "category": "Data science",
+      "aliases": [
+        "hypothesis testing",
+        "hipotez testi"
+      ]
+    },
+    {
+      "name": "Exploratory Data Analysis",
+      "category": "Data science",
+      "aliases": [
+        "exploratory data analysis",
+        "eda",
+        "keşifsel veri analizi"
+      ]
+    },
+    {
+      "name": "Time Series Analysis",
+      "category": "Data science",
+      "aliases": [
+        "time series analysis",
+        "zaman serisi"
+      ]
+    },
+    {
+      "name": "Clustering",
+      "category": "Machine learning",
+      "aliases": [
+        "clustering",
+        "kümeleme"
+      ]
+    },
+    {
+      "name": "Classification Models",
+      "category": "Machine learning",
+      "aliases": [
+        "classification model",
+        "sınıflandırma modeli"
+      ]
+    },
+    {
+      "name": "Regression Models",
+      "category": "Machine learning",
+      "aliases": [
+        "regression model",
+        "regresyon modeli"
+      ]
+    },
+    {
+      "name": "Model Monitoring",
+      "category": "Machine learning",
+      "aliases": [
+        "model monitoring",
+        "model izleme"
+      ]
+    },
+    {
+      "name": "Data Drift",
+      "category": "Machine learning",
+      "aliases": [
+        "data drift",
+        "veri kayması"
+      ]
+    },
+    {
+      "name": "Vector Database",
+      "category": "Databases",
+      "aliases": [
+        "vector database",
+        "vektör veritabanı"
+      ]
+    },
+    {
+      "name": "Semantic Search",
+      "category": "NLP",
+      "aliases": [
+        "semantic search",
+        "anlamsal arama"
+      ]
+    },
+    {
+      "name": "Prompt Design",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "prompt design",
+        "istem tasarımı"
+      ]
+    },
+    {
+      "name": "Model Context Protocol",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "model context protocol"
+      ]
+    },
+    {
+      "name": "Function Calling",
+      "category": "Artificial Intelligence",
+      "aliases": [
+        "function calling"
+      ]
+    },
+    {
+      "name": "Evaluation Harness",
+      "category": "Machine learning",
+      "aliases": [
+        "evaluation harness",
+        "model değerlendirme"
+      ]
+    },
+    {
+      "name": "Image Segmentation",
+      "category": "Computer vision",
+      "aliases": [
+        "image segmentation",
+        "görüntü segmentasyonu"
+      ]
+    },
+    {
+      "name": "Object Detection",
+      "category": "Computer vision",
+      "aliases": [
+        "object detection",
+        "nesne tespiti"
+      ]
+    },
+    {
+      "name": "Image Classification",
+      "category": "Computer vision",
+      "aliases": [
+        "image classification",
+        "görüntü sınıflandırma"
+      ]
+    },
+    {
+      "name": "Optical Character Recognition Systems",
+      "category": "Computer vision",
+      "aliases": [
+        "document ocr"
+      ]
+    },
+    {
+      "name": "Pandas Profiling",
+      "category": "Data science",
+      "aliases": [
+        "ydata profiling"
+      ]
+    },
+    {
+      "name": "Great Tables",
+      "category": "Data science",
+      "aliases": [
+        "great tables"
+      ]
+    },
+    {
+      "name": "Stream Processing",
+      "category": "Data engineering",
+      "aliases": [
+        "stream processing",
+        "akış işleme"
+      ]
+    },
+    {
+      "name": "Batch Processing",
+      "category": "Data engineering",
+      "aliases": [
+        "batch processing",
+        "toplu işleme"
+      ]
+    },
+    {
+      "name": "Change Data Capture",
+      "category": "Data engineering",
+      "aliases": [
+        "change data capture",
+        "cdc"
+      ]
+    },
+    {
+      "name": "Data Contract",
+      "category": "Data engineering",
+      "aliases": [
+        "data contract",
+        "veri sözleşmesi"
+      ]
+    },
+    {
+      "name": "Slowly Changing Dimensions",
+      "category": "Data engineering",
+      "aliases": [
+        "slowly changing dimension",
+        "scd"
+      ]
+    },
+    {
+      "name": "Medallion Architecture",
+      "category": "Data engineering",
+      "aliases": [
+        "medallion architecture"
+      ]
+    },
+    {
+      "name": "Reverse Proxy",
+      "category": "DevOps",
+      "aliases": [
+        "reverse proxy",
+        "ters vekil sunucu"
+      ]
+    },
+    {
+      "name": "Infrastructure as Code",
+      "category": "DevOps",
+      "aliases": [
+        "infrastructure as code",
+        "altyapı olarak kod"
+      ]
+    },
+    {
+      "name": "Blue Green Deployment",
+      "category": "DevOps",
+      "aliases": [
+        "blue green deployment",
+        "mavi yeşil dağıtım"
+      ]
+    },
+    {
+      "name": "Canary Release",
+      "category": "DevOps",
+      "aliases": [
+        "canary release",
+        "kanarya dağıtımı"
+      ]
+    },
+    {
+      "name": "Incident Response",
+      "category": "Cybersecurity",
+      "aliases": [
+        "incident response",
+        "olay müdahalesi"
+      ]
+    },
+    {
+      "name": "Vulnerability Scanning",
+      "category": "Cybersecurity",
+      "aliases": [
+        "vulnerability scanning",
+        "zafiyet tarama"
+      ]
+    },
+    {
+      "name": "Secrets Management",
+      "category": "Cybersecurity",
+      "aliases": [
+        "secrets management",
+        "gizli bilgi yönetimi"
+      ]
+    },
+    {
+      "name": "Security Awareness",
+      "category": "Cybersecurity",
+      "aliases": [
+        "security awareness",
+        "güvenlik farkındalığı"
+      ]
+    },
+    {
+      "name": "SAP Build",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap build"
+      ]
+    },
+    {
+      "name": "SAP Datasphere",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap datasphere"
+      ]
+    },
+    {
+      "name": "Fiori Elements",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "fiori elements"
+      ]
+    },
+    {
+      "name": "Adobe Forms",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "adobe forms",
+        "sap adobe forms"
+      ]
+    },
+    {
+      "name": "Smart Forms",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "smart forms"
+      ]
+    },
+    {
+      "name": "BRFplus",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "brfplus",
+        "brf+"
+      ]
+    },
+    {
+      "name": "Enhancement Framework",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "enhancement framework"
+      ]
+    },
+    {
+      "name": "SAP Commerce",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap commerce",
+        "hybris"
+      ]
+    },
+    {
+      "name": "SAP Fieldglass",
+      "category": "SAP and ABAP",
+      "aliases": [
+        "sap fieldglass"
+      ]
+    },
+    {
+      "name": "Oracle E-Business Suite",
+      "category": "ERP systems",
+      "aliases": [
+        "oracle e business suite",
+        "ebs"
+      ]
+    },
+    {
+      "name": "IFS ERP",
+      "category": "ERP systems",
+      "aliases": [
+        "ifs erp",
+        "ifs applications"
+      ]
+    },
+    {
+      "name": "Unit4",
+      "category": "ERP systems",
+      "aliases": [
+        "unit4"
+      ]
+    },
+    {
+      "name": "Priority ERP",
+      "category": "ERP systems",
+      "aliases": [
+        "priority erp"
+      ]
+    },
+    {
+      "name": "Communication Planning",
+      "category": "Professional skills",
+      "aliases": [
+        "communication planning"
+      ]
+    },
+    {
+      "name": "Stakeholder Communication",
+      "category": "Professional skills",
+      "aliases": [
+        "stakeholder communication",
+        "paydaş iletişimi"
+      ]
+    },
+    {
+      "name": "Coaching",
+      "category": "Professional skills",
+      "aliases": [
+        "coaching",
+        "koçluk"
+      ]
+    },
+    {
+      "name": "Decision Making",
+      "category": "Professional skills",
+      "aliases": [
+        "decision making",
+        "karar verme"
+      ]
+    },
+    {
+      "name": "Collaboration",
+      "category": "Professional skills",
+      "aliases": [
+        "collaboration",
+        "iş birliği"
+      ]
+    },
+    {
+      "name": "Adaptability",
+      "category": "Professional skills",
+      "aliases": [
+        "adaptability",
+        "uyum sağlama"
+      ]
+    },
+    {
+      "name": "Requirements Workshop",
+      "category": "Business Analysis",
+      "aliases": [
+        "requirements workshop",
+        "gereksinim çalıştayı"
+      ]
+    },
+    {
+      "name": "As Is To Be",
+      "category": "Business Analysis",
+      "aliases": [
+        "as is to be",
+        "mevcut durum hedef durum"
+      ]
+    },
+    {
+      "name": "Gap Assessment",
+      "category": "Business Analysis",
+      "aliases": [
+        "gap assessment"
+      ]
+    },
+    {
+      "name": "Use Case Modeling",
+      "category": "Business Analysis",
+      "aliases": [
+        "use case modeling"
+      ]
+    },
+    {
+      "name": "User Story Mapping",
+      "category": "Business Analysis",
+      "aliases": [
+        "user story mapping",
+        "kullanıcı hikayesi haritalama"
+      ]
+    },
+    {
+      "name": "Prioritization",
+      "category": "Project management",
+      "aliases": [
+        "prioritization",
+        "önceliklendirme"
+      ]
+    },
+    {
+      "name": "Release Planning",
+      "category": "Project management",
+      "aliases": [
+        "release planning",
+        "sürüm planlama"
+      ]
+    },
+    {
+      "name": "Capacity Planning",
+      "category": "Project management",
+      "aliases": [
+        "capacity planning",
+        "kapasite planlama"
+      ]
+    },
+    {
+      "name": "Dependency Management",
+      "category": "Project management",
+      "aliases": [
+        "dependency management",
+        "bağımlılık yönetimi"
+      ]
+    },
+    {
+      "name": "Lessons Learned",
+      "category": "Project management",
+      "aliases": [
+        "lessons learned",
+        "öğrenilen dersler"
+      ]
+    },
+    {
+      "name": "Status Reporting",
+      "category": "Project management",
+      "aliases": [
+        "status reporting",
+        "durum raporlama"
+      ]
+    },
+    {
+      "name": "Load Testing",
+      "category": "Software testing",
+      "aliases": [
+        "load testing",
+        "yük testi"
+      ]
+    },
+    {
+      "name": "Security Testing",
+      "category": "Software testing",
+      "aliases": [
+        "security testing",
+        "güvenlik testi"
+      ]
+    },
+    {
+      "name": "Smoke Testing",
+      "category": "Software testing",
+      "aliases": [
+        "smoke testing",
+        "duman testi"
+      ]
+    },
+    {
+      "name": "Exploratory Testing",
+      "category": "Software testing",
+      "aliases": [
+        "exploratory testing",
+        "keşifsel test"
+      ]
+    },
+    {
+      "name": "Test Planning",
+      "category": "Software testing",
+      "aliases": [
+        "test planning",
+        "test planlama"
+      ]
+    },
+    {
+      "name": "Code Coverage",
+      "category": "Software testing",
+      "aliases": [
+        "code coverage",
+        "kod kapsama"
+      ]
+    },
+    {
+      "name": "Mutation Testing",
+      "category": "Software testing",
+      "aliases": [
+        "mutation testing"
+      ]
+    },
+    {
+      "name": "Usability Testing",
+      "category": "Software testing",
+      "aliases": [
+        "usability testing",
+        "kullanılabilirlik testi"
+      ]
+    },
+    {
+      "name": "Pair Programming",
+      "category": "Professional skills",
+      "aliases": [
+        "pair programming",
+        "eşli programlama"
+      ]
+    },
+    {
+      "name": "Code Review",
+      "category": "Software testing",
+      "aliases": [
+        "code review",
+        "kod incelemesi"
+      ]
+    },
+    {
+      "name": "Technical Writing",
+      "category": "Professional skills",
+      "aliases": [
+        "technical writing"
+      ]
+    },
+    {
+      "name": "Knowledge Sharing",
+      "category": "Professional skills",
+      "aliases": [
+        "knowledge sharing",
+        "bilgi paylaşımı"
+      ]
+    }
+  ]
+}

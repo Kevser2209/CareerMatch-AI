@@ -1,0 +1,56 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dependencies
+node_modules/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Caches and bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+huggingface_cache/
+model_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.ckpt
+
+# Build output
+dist/
+
+# Temporary files
+*.tmp
+*.log
+
+# Uploaded resumes and generated personal data
+private/
+uploads/
+resumes/
+tmp/uploads/
+personal-data/
+generated/
+*.pdf
+*.doc
+*.docx
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
