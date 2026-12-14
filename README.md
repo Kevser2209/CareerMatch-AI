@@ -34,6 +34,7 @@ The platform combines Natural Language Processing (NLP), machine learning, multi
 - Data Privacy
 - Known Limitations
 - Future Improvements
+- AI-Assisted Development Process
 - Developer
 
 ---
@@ -852,6 +853,86 @@ Potential future development areas include:
 
 These items represent possible future improvements
 and are not part of the current implemented feature set.
+
+---
+
+## AI-Assisted Development Process
+
+CareerMatch AI was built in Cursor. The developer set the product
+scope, the approved visual direction, and the scoring rules in that
+workspace. Cursor's coding agent drafted and revised the application
+code that is now in this repository.
+
+This repository does not contain a ChatGPT prompt archive. Specific
+ChatGPT conversations, unused prompts, and unverified tool claims are
+therefore not listed here.
+
+### Requirements and architecture
+
+The developer specified the modules, the FastAPI and React split, and
+the rule that semantic similarity stays outside the overall score.
+Cursor then implemented those boundaries in `backend/` and `frontend/`.
+The local skill catalog and the template interview bank were kept as
+project data, not replaced with generated questions or invented scores.
+
+### Interface and components
+
+An early interface was not accepted. Later UI work followed the
+developer's approved cream, orange, blue, and green direction.
+Cursor edited the React pages, charts, and shared layout while that
+direction stayed in place. The running local application was checked
+after dashboard, chart, and Skill Center changes.
+
+### Backend development and debugging
+
+Cursor edited the FastAPI services for resume analysis, job matching,
+comparison, interview selection, and ReportLab PDF reports. API
+response fields and the CSV export were left in place when the PDF
+layout was rebuilt.
+
+One backend test failed with `AssertionError: 57.8 is not None`.
+The optional semantic model was installed and returned that similarity
+for the fixture. The cause was identified before the test changed.
+The default suite now avoids loading model weights, and a separate test
+supplies a stub score to show that a real semantic value is not added
+to the overall score. Semantic analysis in the application was not
+turned off to make the test pass.
+
+The dashboard hint "Kayıtlı ilan skoru yok" appeared while a valid
+average score was already on screen. The hint had required two dated
+analyses. The empty wording remains only when no numeric score exists.
+
+The Skill Center count was inspected and not changed. The same skill
+is counted once for each saved CV analysis and each saved job analysis.
+A short caption was added to say what that count represents.
+
+### Testing and documentation
+
+`python -m unittest discover -s tests` was run in this workspace.
+Without the semantic integration flag, the result was 47 tests and
+1 skipped integration test. `npm run lint` and `npm run build` were
+run after the interface and reporting work, and both completed
+successfully. Sample PDF pages were rendered and checked for Turkish
+text, a missing semantic score, a supplied semantic score, and
+multi-page tables.
+
+The English project README was placed in this file from the
+developer's supplied text. This process section was added later for
+the TNC submission. No live application URL is documented, because
+this repository does not include one.
+
+### Human review
+
+Generated code was accepted only after the developer's constraints
+and the checks above.
+
+- Scoring formulas were not rewritten to satisfy a report or a test.
+- The failing semantic assertion was not removed or weakened.
+- Missing semantic scores stay empty. They are not stored as zero.
+- Local user records were not deleted during the quality checks.
+- Screenshots used in this README were reviewed for personal data.
+  Findings are recorded with the project submission, not hidden by
+  altering the images in this change.
 
 ---
 
