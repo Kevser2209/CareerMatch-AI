@@ -14,6 +14,14 @@ CareerMatch AI is a full-stack, AI-powered career analytics platform designed to
 
 The platform combines Natural Language Processing (NLP), machine learning, multilingual semantic similarity, and rule-based skill analysis within a modern and responsive web application.
 
+### Live Demo
+
+**Live Demo:** [https://career-match-ai-lime.vercel.app](https://career-match-ai-lime.vercel.app)
+
+**Backend API:** [https://careermatch-ai-backend-mo1g.onrender.com](https://careermatch-ai-backend-mo1g.onrender.com)
+
+**API Documentation:** [https://careermatch-ai-backend-mo1g.onrender.com/docs](https://careermatch-ai-backend-mo1g.onrender.com/docs)
+
 ![CareerMatch AI Dashboard](screenshots/dashboard.png)
 
 ---
@@ -30,6 +38,7 @@ The platform combines Natural Language Processing (NLP), machine learning, multi
 - Project Structure
 - API Documentation
 - Installation and Setup
+- Deployment
 - Testing and Validation
 - Data Privacy
 - Known Limitations
@@ -688,6 +697,31 @@ http://localhost:5173
 
 ---
 
+## Deployment
+
+The public application is deployed separately from the local development setup.
+
+| Component | Value |
+|---|---|
+| Frontend | Vercel Hobby |
+| Backend | Render Free |
+| Python | 3.12.12 |
+| Production semantic setting | `CAREERMATCH_SEMANTIC=0` |
+
+**Live Demo:** [https://career-match-ai-lime.vercel.app](https://career-match-ai-lime.vercel.app)
+
+**Backend API:** [https://careermatch-ai-backend-mo1g.onrender.com](https://careermatch-ai-backend-mo1g.onrender.com)
+
+**API Documentation:** [https://careermatch-ai-backend-mo1g.onrender.com/docs](https://careermatch-ai-backend-mo1g.onrender.com/docs)
+
+The live demo uses TF-IDF-based analysis. Semantic similarity is not calculated in production because `CAREERMATCH_SEMANTIC=0`. The semantic model remains optional in a local environment and can be enabled there with the optional dependency file.
+
+On Render Free, the service can sleep between requests. The first request may take 50 seconds or longer while the instance starts.
+
+Use a sample CV that does not contain personal data when testing the public demo.
+
+---
+
 ## Testing and Validation
 
 The project includes automated backend tests and
@@ -918,8 +952,8 @@ multi-page tables.
 
 The English project README was placed in this file from the
 developer's supplied text. This process section was added later for
-the TNC submission. No live application URL is documented, because
-this repository does not include one.
+the TNC submission. The live demo, backend, and API documentation
+URLs were added after the Vercel and Render deployment.
 
 ### Human review
 
